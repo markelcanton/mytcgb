@@ -749,11 +749,11 @@
                 {
                     "slot": 5,
                     "name": "Pignite",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/RSV10PT5/RSV10PT5_ES_12.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_30.png",
                     "expansion": [
-                        "MEGA Dream ex"
+                        "Héroes Ascendentes"
                     ],
-                    "code": "m2a 025",
+                    "code": "ASC030",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -763,12 +763,12 @@
                     "variants": [
                         {
                             "language": "Japonés",
-                            "type": "",
-                            "format": "I (no válida en torneos)",
+                            "type": "Uncommon",
+                            "format": "J",
                             "condition": "Near Mint",
-                            "price": "",
+                            "price": "~0,10€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEGA-Dream-ex/Pignite-m2a025?language=7&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Ascended-Heroes-Additionals/Pignite-V2-xASC030?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -1759,6 +1759,60 @@
                     ]
                 },
                 {
+                    "slot": 5,
+                    "name": "Crocalor",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_30.png",
+                    "expansion": [
+                        "Chispas Fulgurantes"
+                    ],
+                    "code": "SSP030",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Common",
+                            "format": "H",
+                            "condition": "",
+                            "price": "~0,02€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Crocalor-SSP030?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Skeledirge",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_31.png",
+                    "expansion": [
+                        "Chispas Fulgurantes"
+                    ],
+                    "code": "SSP031",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Rare",
+                            "format": "H",
+                            "condition": "",
+                            "price": "~0,02€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Skeledirge-V1-SSP031?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
                     "slot": 7,
                     "name": "Quaxly",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SVP/SVP_ES_3.png",
@@ -1821,6 +1875,87 @@
         {
             "number": 11,
             "cards": [
+                {
+                    "slot": 1,
+                    "name": "Poké Ball",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/G1/G1_ES_67.png",
+                    "expansion": [
+                        "Generaciones"
+                    ],
+                    "code": "GEN 67",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon + Foil",
+                            "format": "XY (no válida en torneos)",
+                            "condition": "",
+                            "price": "~5€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Generations/Poke-Ball-GEN67?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Vínculo Espiritual de Gardevoir",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/XY5/XY5_ES_130.png",
+                    "expansion": [
+                        "Duelos Primigenios"
+                    ],
+                    "code": "PRC 130",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon + Foil",
+                            "format": "XY (no válida en torneos)",
+                            "condition": "",
+                            "price": "~5€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Primal-Clash/Gardevoir-Spirit-Link-PRC130?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Popplio",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM1/SM1_ES_39.png",
+                    "expansion": [
+                        "Colección de McDonald's 2017"
+                    ],
+                    "code": "MCD17 4",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Promo + Foil",
+                            "format": "Sol y Luna (no válidas en torneos)",
+                            "condition": "",
+                            "price": "~2,50€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/McDonalds-Collection-2017/Popplio-MCD174?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
                 {
                     "slot": 4,
                     "name": "Electabuzz",
@@ -1952,6 +2087,33 @@
                             "price": "8€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Unbroken-Bonds/Salazzle-UNB31?language=1&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
+                    "name": "Eevee",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV3PT5/SV3PT5_ES_133.png",
+                    "expansion": [
+                        "151"
+                    ],
+                    "code": "MEW133",
+                    "noTrade": true,
+                    "reservada": true,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Common",
+                            "format": "G (no válida en torneos)",
+                            "condition": "",
+                            "price": "~0,02€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/151/Eevee-V1-MEW133?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]

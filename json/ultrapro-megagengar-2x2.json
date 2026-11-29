@@ -2072,6 +2072,60 @@
             "number": 24,
             "cards": [
                 {
+                    "slot": 1,
+                    "name": "Kartana",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM7/SM7_ES_101.png",
+                    "expansion": [
+                        "Tormenta Celestial"
+                    ],
+                    "code": "CES 101",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Rare + Foil",
+                            "format": "Sol y Luna (no válidas en torneos)",
+                            "condition": "Played",
+                            "price": "2€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Celestial-Storm/Kartana-CES101?language=4&minCondition=6&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Fósil Garra Anorith",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/XY11/XY11_ES_100.png",
+                    "expansion": [
+                        "Asedio de Vapor"
+                    ],
+                    "code": "STS 100",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil",
+                            "format": "XY (no válida en torneos)",
+                            "condition": "Excellent",
+                            "price": "10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Steam-Siege/Claw-Fossil-Anorith-STS100?language=4&minCondition=6&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
                     "slot": 3,
                     "name": "Oranguru",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM1/SM1_ES_113.png",

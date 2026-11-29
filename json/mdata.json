@@ -29,6 +29,7 @@
                 {
                     "name": "Megaevolución",
                     "options": [
+                        { "name": "Puños Fluidos", "image": "https://images.scrydex.com/pokemon/me7-logo/logo" },
                         { "name": "Dominio Delta", "image": "https://images.scrydex.com/pokemon/me6-logo/logo" },
                         { "name": "Celebración 30.º Aniversario", "image": "https://images.scrydex.com/pokemon/me55-logo/logo" },
                         { "name": "Oscuridad Absoluta", "image": "https://images.scrydex.com/pokemon/me5-logo/logo" },
@@ -205,7 +206,7 @@
                     "name": "e-Card",
                     "options": [
                         { "name": "Skyridge", "image": "https://images.scrydex.com/pokemon/ecard3-logo/logo" },
-                        { "name": "Aquapolis", "image": "https://images.scrydex.com/pokemon/ecard2-logo/logo    " },
+                        { "name": "Aquapolis", "image": "https://images.scrydex.com/pokemon/ecard2-logo/logo" },
                         { "name": "Expedition Base Set", "image": "https://images.scrydex.com/pokemon/ecard1-logo/logo" }
                     ]
                 },
@@ -260,6 +261,7 @@
                 {
                     "name": "Colecciones del McDonald's",
                     "options": [
+                        { "name": "Colección de McDonald's 2026", "image": "https://zqamujmfavwrsqlgbead.supabase.co/storage/v1/object/public/guide-images/c326e1d0-890c-4d19-b317-bce50134fa56/1795618021143-xmxzmg.png" },
                         { "name": "Colección de McDonald's 2024", "image": "https://images.scrydex.com/pokemon/mcd12-logo/logo" },
                         { "name": "Colección de McDonald's 2023", "image": "https://images.scrydex.com/pokemon/mcd12-logo/logo" },
                         { "name": "Colección de McDonald's 2022", "image": "https://images.scrydex.com/pokemon/mcd22-logo/logo" },
@@ -280,7 +282,210 @@
         {
             "set": "Set asiático",
             "series": [
-                
+                {
+                    "name": "Megaevolución",
+                    "options": [
+                        { "name": "Aura Seeker", "image": "" },
+                        { "name": "30th Celebration Premium Deck Set: Espeon & Umbreon", "image": "https://images.scrydex.com/pokemon/mf_ja-logo/logo" },
+                        { "name": "30th Celebration (Japonés)", "image": "https://images.tcggo.com/tcggo/storage/40782/30th-celebration-japanese.png" },
+                        { "name": "Storm Emeralda", "image": "https://images.tcggo.com/tcggo/storage/63878/storm_emeralda.png" },
+                        { "name": "Abyss Eye", "image": "https://images.tcggo.com/tcggo/storage/63877/abyss_eye.png" },
+                        { "name": "Ninja Spinner", "image": "https://images.tcggo.com/tcggo/storage/63876/ninja_spinner.png" },
+                        { "name": "Nihil Zero", "image": "https://images.tcggo.com/tcggo/storage/63875/nihil_zero.png" },
+                        { "name": "Start Deck 100 Battle Collection", "image": "https://images.scrydex.com/pokemon/mc_ja-logo/logo" },
+                        { "name": "Start Deck 100 Battle Collection CoroCiao Version", "image": "https://images.scrydex.com/pokemon/mp1_ja-logo/logo" },
+                        { "name": "MEGA Dream ex", "image": "https://images.tcggo.com/tcggo/storage/63874/mega_dream.png" },
+                        { "name": "Inferno X", "image": "https://images.tcggo.com/tcggo/storage/63873/inferno_x.png" },
+                        { "name": "Mega Diancie ex Starter Set MEGA", "image": "https://images.scrydex.com/pokemon/mbd_ja-logo/logo" },
+                        { "name": "Mega Gengar ex Starter Set MEGA", "image": "https://images.scrydex.com/pokemon/mbg_ja-logo/logo" },
+                        { "name": "Mega Premium Trainer Box", "image": "https://images.scrydex.com/pokemon/ma_ja-logo/logo" },
+                        { "name": "Mega Symphonia", "image": "https://images.tcggo.com/tcggo/storage/63871/mega_symphonia.png" },
+                        { "name": "Mega Brave", "image": "https://images.tcggo.com/tcggo/storage/63872/mega_brave.png" },
+                        { "name": "Mega Evolution Promos", "image": "https://images.scrydex.com/pokemon/mp_ja-logo/logo" }
+                    ]
+                },
+                {
+                    "name": "Escarlata y Púrpura",
+                    "options": [
+                        { "name": "Black Bolt JP", "image": "https://images.tcggo.com/tcggo/storage/63870/black_bolt.png" },
+                        { "name": "White Flare JP", "image": "https://images.tcggo.com/tcggo/storage/63869/white_flare.png" },
+                        { "name": "Glory of Team Rocket", "image": "https://images.tcggo.com/tcggo/storage/63868/team_rocket.png" },
+                        { "name": "Hot Air Arena", "image": "https://images.tcggo.com/tcggo/storage/63867/hot_air.png" },
+                        { "name": "Marnie's Morpeko & Grimmsnarl ex Starter Set ex", "image": "https://images.tcggo.com/tcggo/storage/63867/hot_air.png" },
+                        { "name": "Steven's Beldum & Metagross ex Starter Set ex", "image": "https://images.scrydex.com/pokemon/svod_ja-logo/logo" },
+                        { "name": "Battle Partners", "image": "https://images.tcggo.com/tcggo/storage/63866/battle_partners.png" },
+                        { "name": "Terastal Festival ex", "image": "https://images.tcggo.com/tcggo/storage/63865/terastal_festival.png" },
+                        { "name": "Super Electric Breaker", "image": "https://images.tcggo.com/tcggo/storage/63864/electric_breaker.png" },
+                        { "name": "Paradise Dragona", "image": "https://images.tcggo.com/tcggo/storage/63863/paradise_dragona.png" },
+                        { "name": "Stella Miracle", "image": "https://images.tcggo.com/tcggo/storage/63862/stellar_crown.png" },
+                        { "name": "Night Wanderer", "image": "https://images.tcggo.com/tcggo/storage/63861/night_wanderer.png" },
+                        { "name": "Mask of Change", "image": "https://images.tcggo.com/tcggo/storage/63860/mask_change.png" },
+                        { "name": "Crimson Haze", "image": "https://images.tcggo.com/tcggo/storage/63859/crimson_haze.png" },
+                        { "name": "Wild Force", "image": "https://images.tcggo.com/tcggo/storage/63858/wild_force.png" },
+                        { "name": "Cyber Judge", "image": "https://images.tcggo.com/tcggo/storage/63857/cyber_judge.png" },
+                        { "name": "Shiny Treasure ex", "image": "https://images.tcggo.com/tcggo/storage/63856/shiny_treasure.png" },
+                        { "name": "Venusaur & Charizard & Blastoise Special Deck Set ex", "image": "https://zqamujmfavwrsqlgbead.supabase.co/storage/v1/object/public/guide-images/c326e1d0-890c-4d19-b317-bce50134fa56/1792659837948-abnf2p.png" },
+                        { "name": "Future Flash", "image": "https://images.tcggo.com/tcggo/storage/63855/future_flash.png" },
+                        { "name": "Ancient Roar", "image": "https://images.tcggo.com/tcggo/storage/63854/ancient_roar.png" },
+                        { "name": "Raging Surf", "image": "https://images.tcggo.com/tcggo/storage/63853/raging_surf.png" },
+                        { "name": "World Championships 2023 Yokohama Deck: Pikachu", "image": "https://images.scrydex.com/pokemon/wcs23_ja-logo/logo" },
+                        { "name": "Ruler of the Black Flame", "image": "https://images.tcggo.com/tcggo/storage/63852/ruler.png" },
+                        { "name": "Pokémon 151", "image": "https://images.tcggo.com/tcggo/storage/41610/pokemon-151.png" },
+                        { "name": "Clay Burst", "image": "https://images.tcggo.com/tcggo/storage/63850/clay_burst.png" },
+                        { "name": "Snow Hazard", "image": "https://images.tcggo.com/tcggo/storage/63850/clay_burst.png" },
+                        { "name": "Triplet Beat", "image": "https://images.tcggo.com/tcggo/storage/63849/triplet_beat.png" },
+                        { "name": "Violet ex", "image": "https://images.tcggo.com/tcggo/storage/41602/violet-ex.png" },
+                        { "name": "Scarlet ex", "image": "https://images.tcggo.com/tcggo/storage/41600/scarlet-ex.png" },
+                        { "name": "Pokémon Card Game Classic: Venusaur & Lugia ex", "image": "https://zqamujmfavwrsqlgbead.supabase.co/storage/v1/object/public/guide-images/c326e1d0-890c-4d19-b317-bce50134fa56/1792658498265-rgct30.png" },
+                        { "name": "Pokémon Card Game Classic: Charizard & Ho-Oh ex", "image": "https://zqamujmfavwrsqlgbead.supabase.co/storage/v1/object/public/guide-images/c326e1d0-890c-4d19-b317-bce50134fa56/1792658487663-0doni2.png" },
+                        { "name": "Pokémon Card Game Classic: Blastoise & Suicune ex", "image": "https://zqamujmfavwrsqlgbead.supabase.co/storage/v1/object/public/guide-images/c326e1d0-890c-4d19-b317-bce50134fa56/1792658515146-sj95s6.png" },
+                        { "name": "Scarlet & Violet Promos", "image": "https://images.tcggo.com/tcggo/storage/41598/scarlet-violet-promos.png" }
+                    ]
+                },
+                {
+                    "name": "Espada y Escudo",
+                    "options": [
+                        { "name": "VSTAR Universe", "image": "https://images.tcggo.com/tcggo/storage/44969/vstar-universe.png" },
+                        { "name": "Paradigm Trigger", "image": "https://images.tcggo.com/tcggo/storage/44951/paradigm-trigger.png" },
+                        { "name": "Incandescent Arcana", "image": "https://images.tcggo.com/tcggo/storage/44945/incandescent-arcana.png" },
+                        { "name": "Lost Abyss", "image": "https://images.tcggo.com/tcggo/storage/44949/lost-abyss.png" },
+                        { "name": "Pokémon GO JP", "image": "https://images.tcggo.com/tcggo/storage/44952/pokemon-go.png" },
+                        { "name": "Dark Phantasma", "image": "https://images.tcggo.com/tcggo/storage/44939/dark-phantasma.png" },
+                        { "name": "Time Gazer", "image": "https://images.tcggo.com/tcggo/storage/44964/time-gazer.png" },
+                        { "name": "Space Juggler", "image": "https://images.tcggo.com/tcggo/storage/44960/space-juggler.png" },
+                        { "name": "Starter Set VSTAR Lucario", "image": "https://zqamujmfavwrsqlgbead.supabase.co/storage/v1/object/public/guide-images/c326e1d0-890c-4d19-b317-bce50134fa56/1792659289984-i1zuys.png" },
+                        { "name": "Battle Region", "image": "https://images.tcggo.com/tcggo/storage/44937/battle-region.png" },
+                        { "name": "Star Birth", "image": "https://images.tcggo.com/tcggo/storage/44961/star-birth.png" },
+                        { "name": "Start Deck 100", "image": "https://images.tcggo.com/tcggo/storage/44962/start-deck-100.png" },
+                        { "name": "VMAX Climax", "image": "https://images.tcggo.com/tcggo/storage/44966/vmax-climax.png" },
+                        { "name": "25th Anniversary Collection", "image": "https://images.tcggo.com/tcggo/storage/44935/25th-anniversary-collection.png" },
+                        { "name": "Fusion ARTS", "image": "https://images.tcggo.com/tcggo/storage/44944/fusion-arts.png" },
+                        { "name": "Towering Perfection", "image": "https://images.tcggo.com/tcggo/storage/44965/towering-perfection.png" },
+                        { "name": "Blue Sky Stream", "image": "https://images.tcggo.com/tcggo/storage/44938/blue-sky-stream.png" },
+                        { "name": "Gengar VMAX High-Class Deck", "image": "https://images.tcggo.com/tcggo/storage/67597/gangar_deck.png" },
+                        { "name": "Eevee Heroes VMAX Special Set", "image": "https://images.tcggo.com/tcggo/storage/44941/eevee-heroes-vmax-special-set.png" },
+                        { "name": "Eevee Heroes", "image": "https://images.tcggo.com/tcggo/storage/44940/eevee-heroes.png" },
+                        { "name": "Silver Lance", "image": "https://images.tcggo.com/tcggo/storage/44957/silver-lance.png" },
+                        { "name": "Jet Black Spirit", "image": "https://images.tcggo.com/tcggo/storage/44947/jet-black-spirit.png" },
+                        { "name": "Matchless Fighter", "image": "https://images.tcggo.com/tcggo/storage/44950/matchless-fighter.png" },
+                        { "name": "Single Strike Master", "image": "https://images.tcggo.com/tcggo/storage/44959/single-strike-master.png" },
+                        { "name": "Rapid Strike Master", "image": "https://images.tcggo.com/tcggo/storage/44953/rapid-strike-master.png" },
+                        { "name": "Shiny Star V", "image": "https://images.tcggo.com/tcggo/storage/44956/shiny-star-v.png" },
+                        { "name": "VMAX Special Set", "image": "https://images.tcggo.com/tcggo/storage/44968/vmax-special-set.png" },
+                        { "name": "Electrifying Table", "image": "https://images.tcggo.com/tcggo/storage/44942/electrifying-tackle.png" },
+                        { "name": "Legendary Pulse", "image": "https://images.tcggo.com/tcggo/storage/44948/legendary-pulse.png" },
+                        { "name": "Infinity Zone", "image": "https://images.tcggo.com/tcggo/storage/44946/infinity-zone.png" },
+                        { "name": "Explosive Flame Walker", "image": "https://images.tcggo.com/tcggo/storage/44943/explosive-flame-walker.png" },
+                        { "name": "Rebellion Clash", "image": "https://images.tcggo.com/tcggo/storage/44954/rebellion-crash.png" },
+                        { "name": "VMAX Rising", "image": "https://images.tcggo.com/tcggo/storage/44967/vmax-rising.png" },
+                        { "name": "Shield", "image": "https://images.tcggo.com/tcggo/storage/63848/shield.png" },
+                        { "name": "Sword", "image": "https://images.tcggo.com/tcggo/storage/63847/sword.png" },
+                        { "name": "Fighting Starter Set V", "image": "https://images.scrydex.com/pokemon/saf_ja-logo/logo" },
+                        { "name": "Grass Starter Set V", "image": "https://images.scrydex.com/pokemon/sag_ja-logo/logo" },
+                        { "name": "Lightning Starter Set V", "image": "https://images.scrydex.com/pokemon/sal_ja-logo/logo" },
+                        { "name": "Fire Starter Set V", "image": "https://images.scrydex.com/pokemon/sar_ja-logo/logo" },
+                        { "name": "Water Starter Set V", "image": "https://images.scrydex.com/pokemon/saw_ja-logo/logo" },
+                        { "name": "25th Anniversary Promo Pack", "image": "https://images.tcggo.com/tcggo/storage/44936/25th-anniversary-promo-pack.png" },
+                        { "name": "Silver Lance & Jet-Black Spirit Promo Set", "image": "https://images.tcggo.com/tcggo/storage/44958/silver-lance-jet-black-spirit-promo-set.png" },
+                        { "name": "Sword & Shield Promos", "image": "https://images.tcggo.com/tcggo/storage/44963/sword-shield-promos.png" }
+                    ]
+                },
+                {
+                    "name": "Sol y Luna",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "XY",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Negro y Blanco",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Legend",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Platino",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Diamante y Perla",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Pokémon Card Game",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "ADV",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Otras",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "e-Card",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Web",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "VS",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Neo",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Gym",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Original",
+                    "options": [
+                        
+                    ]
+                },
+                {
+                    "name": "Vending",
+                    "options": [
+                        
+                    ]
+                }
             ]
         }
     ],
