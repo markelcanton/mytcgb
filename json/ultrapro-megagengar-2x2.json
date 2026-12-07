@@ -32,12 +32,12 @@
                 },
                 {
                     "slot": 2,
-                    "name": "Terapagos",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_161.png",
+                    "name": "Espeon",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV03/SV03_ES_86.png",
                     "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
+                        "Llamas Obsidianas"
                     ],
-                    "code": "SSP161",
+                    "code": "OBF086",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -46,13 +46,13 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Español",
-                            "type": "Rare",
-                            "format": "H",
-                            "condition": "Near Mint",
+                            "language": "",
+                            "type": "Uncommon",
+                            "format": "G (no válida en torneos)",
+                            "condition": "",
                             "price": "",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play!-Pokemon-Prize-Pack-Series-Seven/Terapagos-PPS7SSP-161?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Obsidian-Flames/Espeon-V1-OBF086?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -80,6 +80,33 @@
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Phantasmal-Flames/Eternatus-PFL069?language=4&minCondition=2&isReverseHolo=N",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Terapagos",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_161.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 7)"
+                    ],
+                    "code": "SSP161",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Rare",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play!-Pokemon-Prize-Pack-Series-Seven/Terapagos-PPS7SSP-161?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -707,33 +734,6 @@
             "number": 8,
             "cards": [
                 {
-                    "slot": 1,
-                    "name": "Dedenne",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH12/SWSH12_ES_85.png",
-                    "expansion": [
-                        "Tempestad Plateada"
-                    ],
-                    "code": "SIT085",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "F (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Silver-Tempest/Dedenne-SIT085?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
                     "slot": 2,
                     "name": "Litten",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV05/SV05_ES_32.png",
@@ -756,60 +756,6 @@
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Temporal-Forces/Litten-V1-TEF032",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Rockruff",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV02/SV02_ES_116.png",
-                    "expansion": [
-                        "Evoluciones en Paldea"
-                    ],
-                    "code": "PAL116",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Common",
-                            "format": "G (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Paldea-Evolved/Rockruff-V1-PAL116?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Lycanroc",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_85.png",
-                    "expansion": [
-                        "Juntos de Aventuras"
-                    ],
-                    "code": "JTG085",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Rare",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Lycanroc-V1-JTG085?language=4&minCondition=2&isReverseHolo=N",
                             "hidden": false
                         }
                     ]
@@ -1788,33 +1734,6 @@
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Phantom-Forces/Poochyena-PHF53?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Diggersby",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/XY5/XY5_ES_90.png",
-                    "expansion": [
-                        "Duelos Primigenios"
-                    ],
-                    "code": "PRC 90",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Rare + Foil",
-                            "format": "XY (no válida en torneos)",
-                            "condition": "Poor",
-                            "price": "0,50€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Primal-Clash/Diggersby-PRC90?language=1&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]
