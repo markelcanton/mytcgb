@@ -409,6 +409,33 @@
                 {
                     "slot": 3,
                     "name": "Luxray",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH45/SWSH45_ES_33.png",
+                    "expansion": [
+                        "Choque Rebelde"
+                    ],
+                    "code": "RCL 62",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Rare",
+                            "format": "D (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Luxray",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH12PT5/SWSH12PT5_ES_44.png",
                     "expansion": [
                         "Cenit Supremo"
@@ -1160,7 +1187,7 @@
                         "Voltaje Vivido"
                     ],
                     "code": "VIV 147",
-                    "noTrade": true,
+                    "noTrade": false,
                     "reservada": false,
                     "vendida": false,
                     "traded": false,
@@ -1169,13 +1196,23 @@
                     "variants": [
                         {
                             "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "D (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,02€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Vivid-Voltage/Bea-VIV147?language=1&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
                             "type": "Uncommon + Foil",
                             "format": "D (no válida en torneos)",
                             "condition": "Near Mint",
                             "price": "",
-                            "stock": 0,
+                            "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Vivid-Voltage/Bea-VIV147?language=1&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
+                            "hidden": true
                         }
                     ]
                 },
@@ -1449,6 +1486,60 @@
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pokemon-GO/PokeStop-V1-PGO068?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Gorra de Patrulla",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV03/SV03_ES_191.png",
+                    "expansion": [
+                        "Llamas Obsidianas"
+                    ],
+                    "code": "OBF191",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon",
+                            "format": "G (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Appletun",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH2/SWSH2_ES_23.png",
+                    "expansion": [
+                        "Choque Rebelde"
+                    ],
+                    "code": "RCL 23",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Rare + Foil",
+                            "format": "D (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
                             "hidden": false
                         }
                     ]
@@ -1737,6 +1828,60 @@
                             "hidden": false
                         }
                     ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Cramorant",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH2/SWSH2_ES_51.png",
+                    "expansion": [
+                        "Choque Rebelde"
+                    ],
+                    "code": "RCL 51",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Rare + Foil",
+                            "format": "D (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Delibird",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH6/SWSH6_ES_32.png",
+                    "expansion": [
+                        "Reinado Escalofriante"
+                    ],
+                    "code": "CRE 32",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Common + Foil",
+                            "format": "E (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
                 }
             ]
         },
@@ -1936,7 +2081,8 @@
                     "name": "Ralts",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_58.png",
                     "expansion": [
-                        "Megaevolución"
+                        "Megaevolución",
+                        "Sobre de premio de Play! (serie 9)"
                     ],
                     "code": "MEG058",
                     "noTrade": false,
@@ -1955,6 +2101,16 @@
                             "stock": 3,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Ralts-MEG058?language=4&minCondition=2",
                             "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Common + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "",
+                            "stock": 1,
+                            "cardmarket-link": "",
+                            "hidden": true
                         }
                     ]
                 },

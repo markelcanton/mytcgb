@@ -2171,6 +2171,16 @@
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Tyrogue-MEG071?language=4&minCondition=2",
                             "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Common + Foil",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Tyrogue-MEG071?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
                         }
                     ]
                 },
@@ -3380,7 +3390,7 @@
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 2,
+                            "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Banette-PBL034?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         },
@@ -9471,7 +9481,7 @@
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 2,
+                            "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Poltchageist-PBL005?language=1&minCondition=2",
                             "hidden": false
                         }
