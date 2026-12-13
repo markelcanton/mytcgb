@@ -755,11 +755,11 @@
                 {
                     "slot": 2,
                     "name": "Lucario",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/DP6/DP6_ES_61.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/MEP/MEP_ES_95.png",
                     "expansion": [
-                        "Despertar de las Leyendas"
+                        "MEP Black Star Promos"
                     ],
-                    "code": "LA 61",
+                    "code": "MEP095",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -768,13 +768,13 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Español o Inglés preferiblemente",
+                            "language": "Español preferiblemente. Si es en Inglés, también bien",
                             "type": "",
                             "format": "",
                             "condition": "Mejor estado a ser posible",
-                            "price": "El precio en Inglés (vía Cardmarket) oscila 1,09€.",
+                            "price": "El precio en Español oscila los 0,02€-0,20€ en Cardmarket",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Legends-Awakened/Lucario-Lv35-LA61?language=1,4&minCondition=3",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEP-Black-Star-Promos/Lucario-MEP095?language=1,4&minCondition=3",
                             "hidden": false
                         }
                     ]
@@ -856,33 +856,6 @@
                             "price": "El precio en Español (vía Cardmarket) oscila los 2€.",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Plasma-Storm/Lucario-PLS78?language=1,4&minCondition=3",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Lucario",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/MEP/MEP_ES_95.png",
-                    "expansion": [
-                        "MEP Black Star Promos"
-                    ],
-                    "code": "MEP095",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español preferiblemente. Si es en Inglés, también bien",
-                            "type": "",
-                            "format": "",
-                            "condition": "Mejor estado a ser posible",
-                            "price": "El precio en Español oscila los 0,02€-0,20€ en Cardmarket",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEP-Black-Star-Promos/Lucario-MEP095?language=1,4&minCondition=3",
                             "hidden": false
                         }
                     ]
@@ -1336,33 +1309,6 @@
                     ]
                 },
                 {
-                    "slot": 7,
-                    "name": "Pignite",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/RSV10PT5/RSV10PT5_ES_12.png",
-                    "expansion": [
-                        "Llama Blanca"
-                    ],
-                    "code": "WHT012",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español o Inglés preferiblemente",
-                            "type": "",
-                            "format": "",
-                            "condition": "Mejor estado a ser posible",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
                     "slot": 8,
                     "name": "Mega-Greninja ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_22.png",
@@ -1421,33 +1367,6 @@
         {
             "number": 9,
             "cards": [
-                {
-                    "slot": 1,
-                    "name": "Skeledirge",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_38.png",
-                    "expansion": [
-                        "Escarlata y Púrpura"
-                    ],
-                    "code": "SVI038",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español o Inglés preferiblemente",
-                            "type": "",
-                            "format": "",
-                            "condition": "Mejor estado a ser posible",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "",
-                            "hidden": false
-                        }
-                    ]
-                },
                 {
                     "slot": 2,
                     "name": "Quaxwell",
