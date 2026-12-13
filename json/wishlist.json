@@ -1309,6 +1309,33 @@
                     ]
                 },
                 {
+                    "slot": 7,
+                    "name": "Crocalor",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_37.png",
+                    "expansion": [
+                        "Escarlata y Púrpura"
+                    ],
+                    "code": "SVI037",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español o Inglés preferiblemente",
+                            "type": "",
+                            "format": "",
+                            "condition": "Mejor estado a ser posible",
+                            "price": "~0,02€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Scarlet-Violet/Crocalor-SVI037?language=1,4&minCondition=3",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
                     "slot": 8,
                     "name": "Mega-Greninja ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_22.png",
@@ -1331,33 +1358,6 @@
                             "price": "~0,25€",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Mega-Greninja-ex-V1-CRI022?language=1,4&minCondition=3",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 9,
-                    "name": "Crocalor",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_37.png",
-                    "expansion": [
-                        "Escarlata y Púrpura"
-                    ],
-                    "code": "SVI037",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español o Inglés preferiblemente",
-                            "type": "",
-                            "format": "",
-                            "condition": "Mejor estado a ser posible",
-                            "price": "~0,02€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Scarlet-Violet/Crocalor-SVI037?language=1,4&minCondition=3",
                             "hidden": false
                         }
                     ]
