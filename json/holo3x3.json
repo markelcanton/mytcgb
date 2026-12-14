@@ -3642,7 +3642,7 @@
             "number": 14,
             "cards": [
                 {
-                    "slot": 7,
+                    "slot": 1,
                     "name": "Kyogre",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_34.png",
                     "expansion": [
@@ -3679,7 +3679,7 @@
                     ]
                 },
                 {
-                    "slot": 8,
+                    "slot": 2,
                     "name": "Deoxys",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_34.png",
                     "expansion": [
@@ -3706,7 +3706,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 3,
                     "name": "Shinx",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV02/SV02_ES_69.png",
                     "expansion": [
@@ -3731,14 +3731,34 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 15,
-            "cards": [
+                },
                 {
-                    "slot": 3,
+                    "slot": 4,
+                    "name": "Luxio",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH9/SWSH9_ES_50.png",
+                    "expansion": [],
+                    "code": "cs5aC 023",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Chino",
+                            "type": "Common",
+                            "format": "F (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Brave-Stars-Charm/Luxio-CS5aC023?language=6&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 5,
                     "name": "Budew",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_4.png",
                     "expansion": [
@@ -3787,7 +3807,7 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 6,
                     "name": "Cranidos",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_44.png",
                     "expansion": [
@@ -3814,7 +3834,7 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 7,
                     "name": "Pachirisu",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_51.png",
                     "expansion": [
@@ -3841,7 +3861,7 @@
                     ]
                 },
                 {
-                    "slot": 6,
+                    "slot": 8,
                     "name": "Ambipom",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH11/SWSH11_ES_145.png",
                     "expansion": [
@@ -3868,7 +3888,7 @@
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 9,
                     "name": "Buneary",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_107.png",
                     "expansion": [
@@ -3893,9 +3913,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 15,
+            "cards": [
                 {
-                    "slot": 8,
+                    "slot": 1,
                     "name": "Mismagius",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_86.png",
                     "expansion": [
@@ -3922,7 +3947,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 2,
                     "name": "Honchkrow",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH12/SWSH12_ES_107.png",
                     "expansion": [
@@ -3947,14 +3972,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 16,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 3,
                     "name": "Stunky",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_53.png",
                     "expansion": [
@@ -3981,7 +4001,7 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 4,
                     "name": "Skuntank",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_54.png",
                     "expansion": [
@@ -4018,7 +4038,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 5,
                     "name": "Bronzor",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_63.png",
                     "expansion": [
@@ -4047,7 +4067,7 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Bronzor-PBL063?language=1&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -4055,7 +4075,34 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 6,
+                    "name": "Bronzong",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_64.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL064",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Common + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Bronzong-PBL064?language=1&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 7,
                     "name": "Spiritomb",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_35.png",
                     "expansion": [
@@ -4084,7 +4131,7 @@
                             "type": "Rare + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Spiritomb-PBL035?language=1&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -4092,7 +4139,7 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 8,
                     "name": "Gible de Cintia",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_102.png",
                     "expansion": [
@@ -4119,7 +4166,7 @@
                     ]
                 },
                 {
-                    "slot": 6,
+                    "slot": 9,
                     "name": "Gabite de Cintia",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_103.png",
                     "expansion": [
@@ -4149,7 +4196,7 @@
                             "type": "Common + Foil",
                             "format": "I",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Cynthias-Gabite-DRI103?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -4159,15 +4206,20 @@
                             "type": "Common + Play! Stamp (serie 8)",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Cynthias-Gabite-PPS8DRI-103?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 16,
+            "cards": [
                 {
-                    "slot": 7,
+                    "slot": 1,
                     "name": "Hippowdon",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_40.png",
                     "expansion": [
@@ -4204,7 +4256,7 @@
                     ]
                 },
                 {
-                    "slot": 8,
+                    "slot": 2,
                     "name": "Drapion",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_52.png",
                     "expansion": [
@@ -4241,7 +4293,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 3,
                     "name": "Croagunk",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_78.png",
                     "expansion": [
@@ -4276,14 +4328,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 17,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 4,
                     "name": "Toxicroak",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_79.png",
                     "expansion": [
@@ -4310,7 +4357,7 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 5,
                     "name": "Carnivine",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_4.png",
                     "expansion": [
@@ -4337,7 +4384,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 6,
                     "name": "Snover",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_35.png",
                     "expansion": [
@@ -4374,7 +4421,7 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 7,
                     "name": "Magnezone",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_47.png",
                     "expansion": [
@@ -4401,7 +4448,7 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 8,
                     "name": "Tangrowth",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_7.png",
                     "expansion": [
@@ -4428,7 +4475,39 @@
                     ]
                 },
                 {
-                    "slot": 6,
+                    "slot": 9,
+                    "name": "Magmortar",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_21.png",
+                    "expansion": [
+                        "Dominio Delta"
+                    ],
+                    "code": "DLR021",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Rare",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Magmortar-V1-DLR021?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 17,
+            "cards": [
+                {
+                    "slot": 1,
                     "name": "Togekiss",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_82.png",
                     "expansion": [
@@ -4455,7 +4534,7 @@
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 2,
                     "name": "Probopass",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_38.png",
                     "expansion": [
@@ -4492,7 +4571,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 3,
                     "name": "Froslass",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV06/SV06_ES_53.png",
                     "expansion": [
@@ -4517,14 +4596,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 18,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 4,
                     "name": "Rotom Corte",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV07/SV07_ES_8.png",
                     "expansion": [
@@ -4551,7 +4625,34 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 5,
+                    "name": "Heatran",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_7.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL007",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Heatran-PBL007?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
                     "name": "Cresselia",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_39.png",
                     "expansion": [
@@ -4578,7 +4679,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 7,
                     "name": "Shaymin",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_3.png",
                     "expansion": [
@@ -4615,7 +4716,66 @@
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 8,
+                    "name": "Snivy",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ZSV10PT5/ZSV10PT5_ES_1.png",
+                    "expansion": [
+                        "Fulgor Negro"
+                    ],
+                    "code": "BLK001",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Common",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Black-Bolt/Snivy-V1-BLK001?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
+                    "name": "Pignite",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/RSV10PT5/RSV10PT5_ES_12.png",
+                    "expansion": [
+                        "MEGA Dream ex"
+                    ],
+                    "code": "m2a 025",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Japonés",
+                            "type": "Fixed",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEGA-Dream-ex/Pignite-m2a025?language=7&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 18,
+            "cards": [
+                {
+                    "slot": 1,
                     "name": "Oshawott",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH10/SWSH10_ES_41.png",
                     "expansion": [
@@ -4642,7 +4802,7 @@
                     ]
                 },
                 {
-                    "slot": 8,
+                    "slot": 2,
                     "name": "Dewott",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH10/SWSH10_ES_42.png",
                     "expansion": [
@@ -4669,7 +4829,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 3,
                     "name": "Patrat",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_70.png",
                     "expansion": [
@@ -4714,14 +4874,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 19,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 4,
                     "name": "Watchog",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_71.png",
                     "expansion": [
@@ -4748,7 +4903,7 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 5,
                     "name": "Purrloin de N",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_96.png",
                     "expansion": [
@@ -4775,7 +4930,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 6,
                     "name": "Liepard de Roxy",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_131.png",
                     "expansion": [
@@ -4794,7 +4949,7 @@
                             "type": "Uncommon + Foil",
                             "format": "I",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Marnies-Liepard-DRI131?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -4802,34 +4957,7 @@
                     ]
                 },
                 {
-                    "slot": 4,
-                    "name": "Tranquill",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/BW7/BW7_ES_124.png",
-                    "expansion": [
-                        "Fronteras Cruzadas"
-                    ],
-                    "code": "BCR 124",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "Blanco y Negro (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "2,50€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Boundaries-Crossed/Tranquill-BCR124?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 5,
+                    "slot": 7,
                     "name": "Blitzle",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_62.png",
                     "expansion": [
@@ -4856,7 +4984,7 @@
                     ]
                 },
                 {
-                    "slot": 6,
+                    "slot": 8,
                     "name": "Drilbur",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_46.png",
                     "expansion": [
@@ -4885,15 +5013,15 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Drilbur-V1-PBL046?language=1&minCondition=2&isReverseHolo=Y",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Drilbur-V1-PBL046?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 9,
                     "name": "Excadrill",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_109.png",
                     "expansion": [
@@ -4918,9 +5046,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 19,
+            "cards": [
                 {
-                    "slot": 8,
+                    "slot": 1,
                     "name": "Whimsicott",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/MEP/MEP_ES_19.png",
                     "expansion": [
@@ -4947,7 +5080,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 2,
                     "name": "Sandile",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_64.png",
                     "expansion": [
@@ -4982,14 +5115,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 20,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 3,
                     "name": "Krokorok",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_65.png",
                     "expansion": [
@@ -5016,7 +5144,7 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 4,
                     "name": "Darumaka de N",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_26.png",
                     "expansion": [
@@ -5043,7 +5171,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 5,
                     "name": "Darmanitan de N",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_27.png",
                     "expansion": [
@@ -5062,7 +5190,7 @@
                             "type": "Uncommon + Foil + Play! Stamp",
                             "format": "I",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,20€",
                             "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Ns-Darmanitan-PPS7JTG-027?language=4&minCondition=2",
                             "hidden": false
@@ -5070,11 +5198,11 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 6,
                     "name": "Dwebble",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_11.png",
                     "expansion": [
-                        "Héroes Ascendentes"
+                        "MEGA Dream ex"
                     ],
                     "code": "m2a 013",
                     "noTrade": false,
@@ -5097,7 +5225,34 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 7,
+                    "name": "Crustle",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_12.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 9)"
+                    ],
+                    "code": "DRI012",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Rare + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Crustle-PPS9DRI-012?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 8,
                     "name": "Sigilyph de N",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_64.png",
                     "expansion": [
@@ -5124,7 +5279,7 @@
                     ]
                 },
                 {
-                    "slot": 6,
+                    "slot": 9,
                     "name": "Yamask",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_82.png",
                     "expansion": [
@@ -5149,9 +5304,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 20,
+            "cards": [
                 {
-                    "slot": 7,
+                    "slot": 1,
                     "name": "Trubbish",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_56.png",
                     "expansion": [
@@ -5188,7 +5348,7 @@
                     ]
                 },
                 {
-                    "slot": 8,
+                    "slot": 2,
                     "name": "Garbodor",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_57.png",
                     "expansion": [
@@ -5215,7 +5375,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 3,
                     "name": "Minccino",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_72.png",
                     "expansion": [
@@ -5260,18 +5420,13 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 21,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 4,
                     "name": "Vanilluxe de N",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_51.png",
                     "expansion": [
-                        "Héroes Ascendentes"
+                        "MEGA Dream ex"
                     ],
                     "code": "m2a 039",
                     "noTrade": false,
@@ -5294,7 +5449,7 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 5,
                     "name": "Emolga",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_30.png",
                     "expansion": [
@@ -5323,7 +5478,7 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Emolga-CRI030?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -5331,7 +5486,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 6,
                     "name": "Escavalier",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_102.png",
                     "expansion": [
@@ -5358,7 +5513,7 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 7,
                     "name": "Foongus",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_10.png",
                     "expansion": [
@@ -5385,7 +5540,34 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 8,
+                    "name": "Frillish",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_27.png",
+                    "expansion": [
+                        "Dominio Delta"
+                    ],
+                    "code": "DLR027",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Common",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Frillish-DLR027?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
                     "name": "Ferroseed",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_62.png",
                     "expansion": [
@@ -5410,9 +5592,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 21,
+            "cards": [
                 {
-                    "slot": 6,
+                    "slot": 1,
                     "name": "Ferrothorn",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_63.png",
                     "expansion": [
@@ -5449,7 +5636,7 @@
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 2,
                     "name": "Klinklang de N",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_105.png",
                     "expansion": [
@@ -5476,7 +5663,7 @@
                     ]
                 },
                 {
-                    "slot": 8,
+                    "slot": 3,
                     "name": "Litwick",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_36.png",
                     "expansion": [
@@ -5513,7 +5700,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 4,
                     "name": "Lampent",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_37.png",
                     "expansion": [
@@ -5538,14 +5725,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 22,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 5,
                     "name": "Bouffalant",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV07/SV07_ES_119.png",
                     "expansion": [
@@ -5572,7 +5754,7 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 6,
                     "name": "Mandibuzz",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_50.png",
                     "expansion": [
@@ -5601,7 +5783,7 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Mandibuzz-PBL050?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -5611,7 +5793,7 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Mandibuzz-PBL050?language=1&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -5619,7 +5801,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 7,
                     "name": "Durant",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_14.png",
                     "expansion": [
@@ -5638,7 +5820,7 @@
                             "type": "Common + Foil",
                             "format": "H",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Durant-JTG014?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -5646,7 +5828,7 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 8,
                     "name": "Larvesta",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_24.png",
                     "expansion": [
@@ -5673,7 +5855,7 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 9,
                     "name": "Volcarona",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_29.png",
                     "expansion": [
@@ -5692,15 +5874,20 @@
                             "type": "Uncommon + Foil",
                             "format": "H",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Volcarona-JTG029?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 22,
+            "cards": [
                 {
-                    "slot": 6,
+                    "slot": 1,
                     "name": "Terrakion",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/RSV10PT5/RSV10PT5_ES_54.png",
                     "expansion": [
@@ -5727,7 +5914,7 @@
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 2,
                     "name": "Virizion",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_15.png",
                     "expansion": [
@@ -5754,7 +5941,34 @@
                     ]
                 },
                 {
-                    "slot": 8,
+                    "slot": 3,
+                    "name": "Thundurus",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_35.png",
+                    "expansion": [
+                        "Dominio Delta"
+                    ],
+                    "code": "DLR035",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Thundurus-DLR035?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
                     "name": "Reshiram",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_17.png",
                     "expansion": [
@@ -5779,14 +5993,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 23,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 5,
                     "name": "Landorus",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_41.png",
                     "expansion": [
@@ -5805,7 +6014,7 @@
                             "type": "Rare + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Landorus-POR041?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -5823,7 +6032,7 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 6,
                     "name": "Froakie",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV03/SV03_ES_56.png",
                     "expansion": [
@@ -5850,7 +6059,7 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 7,
                     "name": "Diggersby",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_65.png",
                     "expansion": [
@@ -5887,7 +6096,7 @@
                     ]
                 },
                 {
-                    "slot": 6,
+                    "slot": 8,
                     "name": "Fletchling",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_66.png",
                     "expansion": [
@@ -5916,7 +6125,7 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Fletchling-POR066?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -5936,7 +6145,7 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Fletchling-POR066?language=1&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -5944,7 +6153,7 @@
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 9,
                     "name": "Fletchinder",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_13.png",
                     "expansion": [
@@ -5979,9 +6188,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 23,
+            "cards": [
                 {
-                    "slot": 8,
+                    "slot": 1,
                     "name": "Talonflame",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_14.png",
                     "expansion": [
@@ -6018,7 +6232,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 2,
                     "name": "Scatterbug",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_7.png",
                     "expansion": [
@@ -6053,14 +6267,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 24,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 3,
                     "name": "Vivillon",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_9.png",
                     "expansion": [
@@ -6087,7 +6296,7 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 4,
                     "name": "Litleo",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_14.png",
                     "expansion": [
@@ -6116,7 +6325,7 @@
                             "type": "Common + Foil",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Litleo-CRI014?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
@@ -6134,7 +6343,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 5,
                     "name": "Pyroar",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_24.png",
                     "expansion": [
@@ -6161,7 +6370,7 @@
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 6,
                     "name": "Pancham",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_83.png",
                     "expansion": [
@@ -6188,7 +6397,7 @@
                     ]
                 },
                 {
-                    "slot": 5,
+                    "slot": 7,
                     "name": "Furfrou",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_88.png",
                     "expansion": [
@@ -6215,7 +6424,7 @@
                     ]
                 },
                 {
-                    "slot": 6,
+                    "slot": 8,
                     "name": "Espurr",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_33.png",
                     "expansion": [
@@ -6252,7 +6461,7 @@
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 9,
                     "name": "Meowstic",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_37.png",
                     "expansion": [
@@ -6277,9 +6486,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 24,
+            "cards": [
                 {
-                    "slot": 8,
+                    "slot": 1,
                     "name": "Honedge",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_56.png",
                     "expansion": [
@@ -6306,7 +6520,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 2,
                     "name": "Aegislash",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_58.png",
                     "expansion": [
@@ -6341,14 +6555,36 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 25,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 3,
+                    "name": "Inkay",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_51.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL051",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Common",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Inkay-PBL051?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
                     "name": "Malamar",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_52.png",
                     "expansion": [
@@ -6383,7 +6619,12 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 25,
+            "cards": [
                 {
                     "slot": 2,
                     "name": "Binacle",
