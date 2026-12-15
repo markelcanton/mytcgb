@@ -1427,7 +1427,7 @@
                         "Sobre de premio de Play! (serie 9)"
                     ],
                     "code": "PFL068",
-                    "noTrade": true,
+                    "noTrade": false,
                     "reservada": true,
                     "vendida": false,
                     "traded": false,
@@ -1440,8 +1440,18 @@
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "1€",
-                            "stock": 0,
+                            "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Toxtricity-V2-PPS9PFL-068?language=4&minCondition=2",
+                            "hidden": true
+                        },
+                        {
+                            "language": "Coreano",
+                            "type": "Rare",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Inferno-X/Toxtricity-V1-m2057?language=10&minCondition=2",
                             "hidden": false
                         }
                     ]
