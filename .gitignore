@@ -1,22 +1,21 @@
-# Skip files
-#json/escanirr.json
+# Repository files
 css/style.txt
 
-# Skip IDE settings
+# IDE settings
 .vscode/
 *.code-workspace
 
-# Skip OS settings
+# OS settings
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# Skip log files
+# Log files
 *.log
 
-# Skip local dependencies
+# Local dependencies
 node_modules/
 
-# Skip editor temporal files
+# Editor temporal files
 *.tmp
 *.bak
