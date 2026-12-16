@@ -79,13 +79,16 @@
     </div>
     
     <div id="variant-detail-modal" class="modal-overlay" style="display: none; z-index: 2500;">
-        <div class="editor-modal-content" style="max-width: 650px;">
-            <div class="editor-modal-header">
-                <h2 id="variant-modal-title">Variantes disponibles:</h2>
+        <div class="editor-modal-content variant-modal-shell">
+            <div class="editor-modal-header variant-modal-header">
+                <div class="variant-header-info">
+                    <span class="variant-header-eyebrow">Inventario disponible</span>
+                    <h2 id="variant-modal-title">Variantes disponibles</h2>
+                </div>
                 <span id="close-variant-modal" class="close-btn-editor">&times;</span>
             </div>
 
-            <div id="variant-boxes-container" class="editor-modal-body" style="gap: 15px; max-height: 70vh; overflow-y: auto;"></div>
+            <div id="variant-boxes-container" class="editor-modal-body variant-boxes-list"></div>
         </div>
     </div>
 

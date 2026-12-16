@@ -1219,7 +1219,7 @@
                     ],
                     "code": "MEG060",
                     "noTrade": false,
-                    "reservada": false,
+                    "reservada": true,
                     "vendida": false,
                     "traded": false,
                     "noDisponible": false,
@@ -1230,20 +1230,20 @@
                             "type": "Double Rare",
                             "format": "I",
                             "condition": "Near Mint",
-                            "price": "0,50€",
+                            "price": "0,17€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Mega-Gardevoir-ex-V1-MEG060?language=4&minCondition=2",
-                            "hidden": false
+                            "hidden": true
                         },
                         {
                             "language": "Español",
                             "type": "Double Rare + Play! Stamp",
                             "format": "I",
                             "condition": "Near Mint",
-                            "price": "2€",
-                            "stock": 1,
+                            "price": "~1,45€",
+                            "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Mega-Gardevoir-ex-PPS8MEG-060?language=4&minCondition=2",
-                            "hidden": true
+                            "hidden": false
                         }
                     ]
                 },
@@ -1424,9 +1424,10 @@
                     "name": "Toxtricity",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_68.png",
                     "expansion": [
-                        "Sobre de premio de Play! (serie 9)"
+                        "Sobre de premio de Play! (serie 9)",
+                        "Inferno X"
                     ],
-                    "code": "PFL068",
+                    "code": "PFL068, m2 057",
                     "noTrade": false,
                     "reservada": true,
                     "vendida": false,
@@ -1766,7 +1767,7 @@
                     ],
                     "code": "POR055",
                     "noTrade": false,
-                    "reservada": false,
+                    "reservada": true,
                     "vendida": false,
                     "traded": false,
                     "noDisponible": false,
@@ -1777,8 +1778,8 @@
                             "type": "Double Rare + Play! Stamp",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "6€",
-                            "stock": 1,
+                            "price": "~2,50€",
+                            "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Mega-Skarmory-ex-PPS9POR-055?language=4&minCondition=2",
                             "hidden": false
                         }

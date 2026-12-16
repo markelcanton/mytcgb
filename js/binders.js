@@ -66,6 +66,123 @@ function formatConditionBadge(conditionText) {
     return `<span class="condition-badge ${cssClass}" title="${fullConditionName}">${code}</span>`;
 }
 
+function buildCodePillsHtml(codeField) {
+    let codes = [];
+    if (Array.isArray(codeField)) {
+        codes = codeField.map(c => String(c).trim()).filter(Boolean);
+    } else if (typeof codeField === 'string' && codeField.trim() !== '') {
+        codes = codeField.split(',').map(c => c.trim()).filter(Boolean);
+    }
+
+    if (codes.length === 0) {
+        return `<span class="variant-code-pill">--</span>`;
+    }
+
+    return codes
+        .map(c => `<span class="variant-code-pill">${c}</span>`)
+        .join('');
+}
+
+function getExpansionMetadata(expName) {
+    if (!expName || !Array.isArray(allExpansionsMasterData)) {
+        return { name: expName || '', image: '', isMainSeries: false };
+    }
+
+    const cleanTarget = expName.trim().toLowerCase();
+    const secondaryWesternSeries = [
+        'sobres de premio de play!',
+        'otras promos',
+        'pop series',
+        "colecciones del mcdonald's"
+    ];
+
+    for (const setObj of allExpansionsMasterData) {
+        const setLower = (setObj.set || '').toLowerCase();
+        const isWestern = setLower === 'set occidental';
+
+        if (!Array.isArray(setObj.series)) continue;
+
+        for (const seriesObj of setObj.series) {
+            const seriesLower = (seriesObj.name || '').toLowerCase();
+            const isMainSeries = isWestern && !secondaryWesternSeries.includes(seriesLower);
+
+            if (!Array.isArray(seriesObj.options)) continue;
+
+            for (const opt of seriesObj.options) {
+                const optName = typeof opt === 'string' ? opt : (opt.name || '');
+                const optImg = typeof opt === 'object' ? (opt.image || '') : '';
+
+                if (optName.trim().toLowerCase() === cleanTarget) {
+                    return {
+                        name: optName,
+                        image: optImg,
+                        isMainSeries
+                    };
+                }
+            }
+        }
+    }
+
+    return { name: expName, image: '', isMainSeries: false };
+}
+
+function buildExpansionBoxHtml(expansionField) {
+    let rawList = [];
+    if (Array.isArray(expansionField)) {
+        rawList = expansionField.map(e => String(e).trim()).filter(Boolean);
+    } else if (typeof expansionField === 'string' && expansionField.trim() !== '') {
+        rawList = expansionField.split(',').map(e => e.trim()).filter(Boolean);
+    }
+
+    if (rawList.length === 0) {
+        return `
+            <div class="card-detail-box">
+                <span class="card-detail-label">Expansión</span>
+                <span class="card-detail-value">--</span>
+            </div>
+        `;
+    }
+
+    const itemsWithMeta = rawList.map((name, idx) => ({
+        ...getExpansionMetadata(name),
+        originalIndex: idx
+    }));
+
+    const sorted = [...itemsWithMeta].sort((a, b) => {
+        const scoreA = (a.isMainSeries ? 10 : 0) + (a.image ? 5 : 0);
+        const scoreB = (b.isMainSeries ? 10 : 0) + (b.image ? 5 : 0);
+        if (scoreB !== scoreA) return scoreB - scoreA;
+        return a.originalIndex - b.originalIndex;
+    });
+
+    const primary = sorted[0];
+    const secondary = sorted.slice(1);
+
+    const primaryLogoHtml = primary.image
+        ? `<img src="${primary.image}" alt="${primary.name}" class="card-expansion-logo" onerror="this.style.display='none'">`
+        : '';
+
+    const secondaryHtml = secondary.length > 0
+        ? `
+            <div class="card-secondary-expansions">
+                <span class="secondary-exp-label">También en:</span>
+                <span class="secondary-exp-list">${secondary.map(s => s.name).join(' · ')}</span>
+            </div>
+        `
+        : '';
+
+    return `
+        <div class="card-detail-box">
+            <span class="card-detail-label">Expansión</span>
+            <div class="card-primary-expansion">
+                ${primaryLogoHtml}
+                <span class="card-detail-value card-primary-expansion-name">${primary.name}</span>
+            </div>
+            ${secondaryHtml}
+        </div>
+    `;
+}
+
 function getCardStatusFlags(cardData) {
     const tieneNoTrade = cardData.noTrade === true ||
         (cardData.price && cardData.price.toUpperCase().includes("NO TRADE")) ||
@@ -156,30 +273,51 @@ function ensureBackdrop() {
     return backdrop;
 }
 
+function getTopMostActiveModal() {
+    const activeModals = Array.from(document.querySelectorAll('.modal-overlay.active'));
+    if (activeModals.length === 0) return null;
+
+    return activeModals.reduce((topModal, currentModal) => {
+        const topZ = parseInt(window.getComputedStyle(topModal).zIndex, 10) || 2000;
+        const currZ = parseInt(window.getComputedStyle(currentModal).zIndex, 10) || 2000;
+        return currZ >= topZ ? currentModal : topModal;
+    });
+}
+
+function updateBackdropHierarchy() {
+    const backdrop = document.getElementById('modal-backdrop');
+    if (!backdrop) return;
+
+    const topModal = getTopMostActiveModal();
+    if (topModal) {
+        const topZ = parseInt(window.getComputedStyle(topModal).zIndex, 10) || 2000;
+        backdrop.style.zIndex = topZ - 1;
+        backdrop.classList.add('active');
+    } else {
+        backdrop.style.zIndex = 1999;
+        backdrop.classList.remove('active');
+    }
+}
+
 function openModal(modal) {
     if (!modal) return;
-    const backdrop = ensureBackdrop();
-
-    backdrop.classList.add('active');
+    ensureBackdrop();
 
     modal.style.display = 'flex';
     setTimeout(() => {
         modal.classList.add('active');
+        updateBackdropHierarchy();
     }, 10);
 }
 
 function closeModal(modal) {
     if (!modal) return;
     modal.classList.remove('active');
+    updateBackdropHierarchy();
 
     setTimeout(() => {
         modal.style.display = 'none';
-
-        const anyActive = document.querySelector('.modal-overlay.active');
-        if (!anyActive) {
-            const backdrop = document.getElementById('modal-backdrop');
-            if (backdrop) backdrop.classList.remove('active');
-        }
+        updateBackdropHierarchy();
     }, 200);
 }
 
@@ -471,14 +609,8 @@ function showDetails(card, pageNum, slotNum) {
 
     window.history.replaceState({}, '', `${window.location.pathname}?${newParams.toString()}`);
 
-    let expansionText = '--';
-    if (Array.isArray(card.expansion)) {
-        expansionText = card.expansion.join(', ');
-    } else if (card.expansion) {
-        expansionText = card.expansion;
-    }
-
-    let infoHtml = `<p><strong>Expansión:</strong> ${expansionText}</p>`;
+    const infoHtml = buildExpansionBoxHtml(card.expansion);
+    const codePillsHtml = buildCodePillsHtml(card.code);
 
     const {
         tieneNoTrade,
@@ -491,15 +623,23 @@ function showDetails(card, pageNum, slotNum) {
 
     let modalBadgesHTML = '';
     if (tieneNoTrade || tieneReservada || tieneVendida || tieneTraded || tieneNoDisponible || tieneConseguida) {
-        modalBadgesHTML += `<div style="display:flex; flex-wrap:wrap; gap:6px; margin: 8px 0 12px 0;">`;
-        if (tieneNoTrade) modalBadgesHTML += `<span class="card-badge badge-notrade" style="position:static;">NO TRADE</span>`;
-        if (tieneReservada) modalBadgesHTML += `<span class="card-badge badge-reserved" style="position:static;">RESERVADA</span>`;
-        if (tieneVendida) modalBadgesHTML += `<span class="card-badge badge-sold" style="position:static;">VENDIDA</span>`;
-        if (tieneTraded) modalBadgesHTML += `<span class="card-badge badge-traded" style="position:static;">TRADED</span>`;
-        if (tieneNoDisponible) modalBadgesHTML += `<span class="card-badge badge-unavailable" style="position:static;">NO DISPONIBLE</span>`;
-        if (tieneConseguida) modalBadgesHTML += `<span class="card-badge badge-conseguida" style="position:static;">CONSEGUIDA</span>`;
+        modalBadgesHTML += `<div class="card-status-pills-row">`;
+        if (tieneNoTrade) modalBadgesHTML += `<span class="card-badge badge-notrade" title="No trade: esta carta pertenece a la colección personal y no está disponible para intercambio ni venta">NO TRADE</span>`;
+        if (tieneReservada) modalBadgesHTML += `<span class="card-badge badge-reserved" title="Reservada: esta carta ya está apartada para otro usuario">RESERVADA</span>`;
+        if (tieneVendida) modalBadgesHTML += `<span class="card-badge badge-sold" title="Vendida: esta carta ya ha sido vendida">VENDIDA</span>`;
+        if (tieneTraded) modalBadgesHTML += `<span class="card-badge badge-traded" title="Traded: esta carta ya ha sido intercambiada">TRADED</span>`;
+        if (tieneNoDisponible) modalBadgesHTML += `<span class="card-badge badge-unavailable" title="No disponible: esta carta no está disponible actualmente">NO DISPONIBLE</span>`;
+        if (tieneConseguida) modalBadgesHTML += `<span class="card-badge badge-conseguida" title="Conseguida: carta de la wishlist ya obtenida">CONSEGUIDA</span>`;
         modalBadgesHTML += `</div>`;
     }
+
+    const externalLinkIcon = `
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+        </svg>
+    `;
 
     const albumSelect = document.getElementById('album-select');
     const selectedOption = albumSelect ? albumSelect.options[albumSelect.selectedIndex] : null;
@@ -512,6 +652,16 @@ function showDetails(card, pageNum, slotNum) {
 
     const variant = visibleVariants.length > 0 ? visibleVariants[0] : {};
 
+    const cardHeaderHtml = `
+        <div class="card-modal-header-block">
+            <h2 class="card-modal-title">
+                <span class="card-modal-name">${card.name || 'Sin nombre'}</span>
+                <span class="card-code-pills-group">${codePillsHtml}</span>
+            </h2>
+            ${modalBadgesHTML}
+        </div>
+    `;
+
     if (isWishlist) {
         const conditionVal = card.condition || variant.condition || '--';
         const languageVal = card.language || variant.language || '--';
@@ -520,17 +670,16 @@ function showDetails(card, pageNum, slotNum) {
         const hasLink = card['cardmarket-link'] || variant['cardmarket-link'];
         const linkUrl = hasLink ? (card['cardmarket-link'] || variant['cardmarket-link']).trim() : '';
         const cmButtonHtml = linkUrl
-            ? `<a href="${linkUrl}" target="_blank" class="cardmarket-btn" style="margin-top:15px;">Ver en Cardmarket</a>`
+            ? `<a href="${linkUrl}" target="_blank" rel="noopener noreferrer" class="variant-cm-btn"><span>Ver en Cardmarket</span>${externalLinkIcon}</a>`
             : '';
 
         modalBody.innerHTML = `
             <div class="modal-img">
                 <img src="${card.image || ''}" style="width:100%; border-radius:8px; box-shadow: 0 4px 15px rgba(0,0,0,0.6);" onerror="this.src='https://tcg.pokemon.com/assets/img/global/tcg-card-back.jpg'">
             </div>
-            <div class="modal-info wishlist-specs">
-                <h2 style="margin-top:0; color:white; margin-bottom: 5px;">${card.name || 'Sin nombre'} (${card.code || '--'})</h2>
-                ${modalBadgesHTML}
-                <div class="info-grid" style="margin: 10px 0 20px 0;">${infoHtml}</div>
+            <div class="modal-info wishlist-specs card-modal-right">
+                ${cardHeaderHtml}
+                ${infoHtml}
                 <div class="specs-details">
                     <h3>Especificaciones:</h3>
                     <ul>
@@ -550,17 +699,16 @@ function showDetails(card, pageNum, slotNum) {
         const hasLink = card['cardmarket-link'] || variant['cardmarket-link'];
         const linkUrl = hasLink ? (card['cardmarket-link'] || variant['cardmarket-link']).trim() : '';
         const cmButtonHtml = linkUrl
-            ? `<a href="${linkUrl}" target="_blank" class="cardmarket-btn" style="margin-top:15px;">Ver en Cardmarket</a>`
+            ? `<a href="${linkUrl}" target="_blank" rel="noopener noreferrer" class="variant-cm-btn"><span>Ver en Cardmarket</span>${externalLinkIcon}</a>`
             : '';
 
         modalBody.innerHTML = `
             <div class="modal-img">
                 <img src="${card.image || ''}" style="width:100%; border-radius:8px; box-shadow: 0 4px 15px rgba(0,0,0,0.6);" onerror="this.src='https://tcg.pokemon.com/assets/img/global/tcg-card-back.jpg'">
             </div>
-            <div class="modal-info wishlist-specs">
-                <h2 style="margin-top:0; color:white; margin-bottom: 5px;">${card.name || 'Sin nombre'} (${card.code || '--'})</h2>
-                ${modalBadgesHTML}
-                <div class="info-grid" style="margin: 10px 0 20px 0;">${infoHtml}</div>
+            <div class="modal-info wishlist-specs card-modal-right">
+                ${cardHeaderHtml}
+                ${infoHtml}
                 <div class="specs-details">
                     <h3>Especificaciones:</h3>
                     <ul>
@@ -583,11 +731,18 @@ function showDetails(card, pageNum, slotNum) {
             <div class="modal-img">
                 <img src="${card.image || ''}" style="width:100%; border-radius:8px; box-shadow: 0 4px 15px rgba(0,0,0,0.6);" onerror="this.src='https://tcg.pokemon.com/assets/img/global/tcg-card-back.jpg'">
             </div>
-            <div class="modal-info" style="display: flex; flex-direction: column; justify-content: center;">
-                <h2 style="margin-top:0; color:white; margin-bottom: 5px;">${card.name || 'Sin nombre'} (${card.code || '--'})</h2>
-                ${modalBadgesHTML}
-                <div class="info-grid" style="margin: 10px 0 20px 0;">${infoHtml}</div>
-                <button id="btn-ver-variantes-boxes" class="btn-disponibles" style="width: 100%;">Ver disponibles (${totalStockSum})</button>
+            <div class="modal-info card-modal-right">
+                ${cardHeaderHtml}
+                ${infoHtml}
+                <button id="btn-ver-variantes-boxes" class="btn-disponibles">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    <span>Ver disponibles (${totalStockSum})</span>
+                </button>
             </div>
         `;
 
@@ -610,7 +765,10 @@ function openVariantBoxesModal(card, variantsList) {
     if (!variantModal || !container) return;
 
     if (titleEl) {
-        titleEl.textContent = `Variantes de ${card.name || 'esta carta'} (${card.code || '-'}):`;
+        titleEl.innerHTML = `
+            <span>${card.name || 'Carta'}</span>
+            <span class="card-code-pills-group">${buildCodePillsHtml(card.code)}</span>
+        `;
     }
 
     container.innerHTML = '';
@@ -620,97 +778,75 @@ function openVariantBoxesModal(card, variantsList) {
             ? v['cardmarket-link'].trim() 
             : (card['cardmarket-link'] || '');
 
-        const langName = v.language || 'Variante';
+        const langName = v.language || 'Idioma N/D';
         const langObj = allLanguagesMasterData.find(l => l.name.toLowerCase() === langName.toLowerCase());
         const flagImg = langObj ? langObj.flag : '';
 
         const flagHtml = flagImg 
-            ? `<img src="${flagImg}" alt="${langName}" title="${langName}" style="width: 28px; height: 20px; object-fit: contain; border-radius: 3px; display: block; margin: 0 auto; cursor: help;">` 
-            : `<span title="${langName}" style="cursor: help;">🌐 ${langName}</span>`;
+            ? `<img src="${flagImg}" alt="${langName}" class="variant-flag-img">` 
+            : `<span class="variant-flag-fallback">🌐</span>`;
 
         const typeVal = v.type || '--';
-        const formatVal = v.format || '';
+        const formatVal = v.format || '--';
         const condBadge = formatConditionBadge(v.condition);
         const priceVal = v.price || '--';
-        const stockVal = v.stock || '1';
+        const stockNum = parseInt(v.stock, 10);
+        const stockVal = !isNaN(stockNum) ? stockNum : (v.stock || '0');
+        const hasStock = !isNaN(stockNum) && stockNum > 0;
 
-        let formatDisplay = formatVal || '--';
-        if (formatVal.toLowerCase().includes('no válida en') || formatVal.toLowerCase().includes('no valida en')) {
-            formatDisplay = `<span style="color: #f85149; font-weight: bold;" title="Esta carta no es válida en torneos.">${formatVal}</span>`;
-        }
+        const isInvalidFormat = formatVal.toLowerCase().includes('no válida en') || formatVal.toLowerCase().includes('no valida en');
+        const formatBadgeClass = isInvalidFormat ? 'variant-reg-pill invalid' : 'variant-reg-pill';
 
-        const variantBox = document.createElement('div');
-        variantBox.style.cssText = `
-            background: #0d1117;
-            border: 1px solid #30363d;
-            border-radius: 8px;
-            padding: 15px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        `;
+        const variantCard = document.createElement('div');
+        variantCard.className = 'variant-card';
 
-        variantBox.innerHTML = `
-            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
-                <div style="background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; justify-content: space-between; min-height: 65px;">
-                    <div style="text-align: center;">
-                        <span style="font-size: 10px; color: #8b949e; font-weight: bold; text-transform: uppercase;">IDIOMA</span>
-                        <hr style="border: none; border-top: 1px solid #30363d; margin: 4px 0 6px 0;">
-                    </div>
-                    <div style="display: flex; align-items: center; justify-content: center;">
-                        ${flagHtml}
+        variantCard.innerHTML = `
+            <div class="variant-card-top">
+                <div class="variant-lang-group">
+                    ${flagHtml}
+                    <div class="variant-title-stack">
+                        <span class="variant-lang-name">${langName}</span>
+                        <span class="variant-type-text" title="${typeVal}">${typeVal}</span>
                     </div>
                 </div>
-                <div style="background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; justify-content: space-between; min-height: 65px;">
-                    <div style="text-align: center;">
-                        <span style="font-size: 10px; color: #8b949e; font-weight: bold; text-transform: uppercase;">TIPO</span>
-                        <hr style="border: none; border-top: 1px solid #30363d; margin: 4px 0 6px 0;">
-                    </div>
-                    <div style="display: flex; align-items: center; justify-content: center; font-size: 11px; color: #c9d1d9; text-align: center; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" title="${typeVal}">
-                        ${typeVal}
+                <span class="${formatBadgeClass}" title="Regulación">${formatVal}</span>
+            </div>
+
+            <div class="variant-metrics-bar">
+                <div class="variant-metric">
+                    <span class="variant-metric-label">Estado</span>
+                    <div class="variant-metric-value">${condBadge}</div>
+                </div>
+                <div class="variant-metric-divider"></div>
+                <div class="variant-metric">
+                    <span class="variant-metric-label">Stock</span>
+                    <div class="variant-metric-value">
+                        <span class="variant-stock-pill ${hasStock ? 'in-stock' : 'out-stock'}">
+                            <span class="stock-dot"></span>
+                            ${stockVal} ud${stockVal === 1 ? '' : 's'}.
+                        </span>
                     </div>
                 </div>
-                <div style="background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; justify-content: space-between; min-height: 65px;">
-                    <div style="text-align: center;">
-                        <span style="font-size: 10px; color: #8b949e; font-weight: bold; text-transform: uppercase;">REGULACIÓN</span>
-                        <hr style="border: none; border-top: 1px solid #30363d; margin: 4px 0 6px 0;">
-                    </div>
-                    <div style="display: flex; align-items: center; justify-content: center; font-size: 11px; color: #c9d1d9; text-align: center;">
-                        ${formatDisplay}
-                    </div>
-                </div>
-                <div style="background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; justify-content: space-between; min-height: 65px;">
-                    <div style="text-align: center;">
-                        <span style="font-size: 10px; color: #8b949e; font-weight: bold; text-transform: uppercase;">ESTADO</span>
-                        <hr style="border: none; border-top: 1px solid #30363d; margin: 4px 0 6px 0;">
-                    </div>
-                    <div style="display: flex; align-items: center; justify-content: center;">
-                        ${condBadge}
-                    </div>
-                </div>
-                <div style="background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; justify-content: space-between; min-height: 65px;">
-                    <div style="text-align: center;">
-                        <span style="font-size: 10px; color: #8b949e; font-weight: bold; text-transform: uppercase;">PRECIO</span>
-                        <hr style="border: none; border-top: 1px solid #30363d; margin: 4px 0 6px 0;">
-                    </div>
-                    <div style="display: flex; align-items: center; justify-content: center; font-size: 12px;">
-                        <span class="price-tag">${priceVal}</span>
-                    </div>
-                </div>
-                <div style="background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; justify-content: space-between; min-height: 65px;">
-                    <div style="text-align: center;">
-                        <span style="font-size: 10px; color: #8b949e; font-weight: bold; text-transform: uppercase;">STOCK</span>
-                        <hr style="border: none; border-top: 1px solid #30363d; margin: 4px 0 6px 0;">
-                    </div>
-                    <div style="display: flex; align-items: center; justify-content: center; font-size: 12px; color: #c9d1d9; font-weight: bold;">
-                        ${stockVal}
-                    </div>
+                <div class="variant-metric-divider"></div>
+                <div class="variant-metric">
+                    <span class="variant-metric-label">Precio</span>
+                    <div class="variant-metric-value variant-price-value">${priceVal}</div>
                 </div>
             </div>
-            ${variantLink ? `<a href="${variantLink}" target="_blank" class="cardmarket-btn" style="width: 100%; text-align: center; display: block; padding: 10px; box-sizing: border-box; font-weight: bold; margin-top: 0;">Ver en Cardmarket</a>` : ''}
+
+            ${variantLink ? `
+                <a href="${variantLink}" target="_blank" rel="noopener noreferrer" class="variant-cm-btn">
+                    <span>Ver en Cardmarket</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                </a>
+            ` : ''}
         `;
 
-        container.appendChild(variantBox);
+        container.appendChild(variantCard);
     });
 
     openModal(variantModal);
@@ -1438,7 +1574,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     document.addEventListener('click', (e) => {
         const backdrop = document.getElementById('modal-backdrop');
         if (e.target === backdrop) {
-            const activeModal = document.querySelector('.modal-overlay.active');
+            const activeModal = getTopMostActiveModal();
             if (activeModal) {
                 if (activeModal.id === 'search-modal' || activeModal.id === 'card-modal') {
                     resetUrlToBinderOnly();
@@ -1920,10 +2056,11 @@ function handleSwipe() {
 }
 
 document.addEventListener('keydown', (e) => {
-    const activeModal = document.querySelector('.modal-overlay.active');
+    const activeModal = getTopMostActiveModal();
 
     if (e.key === 'Escape' || e.key === 'Esc') {
         if (activeModal) {
+            e.preventDefault();
             if (activeModal.id === 'search-modal' || activeModal.id === 'card-modal') {
                 resetUrlToBinderOnly();
             }
