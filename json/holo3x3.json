@@ -10019,14 +10019,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 37,
-            "cards": [
+                },
                 {
-                    "slot": 7,
+                    "slot": 5,
                     "name": "Brie",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV07/SV07_ES_132.png",
                     "expansion": [
@@ -10045,9 +10040,84 @@
                             "type": "Uncommon + Foil + Play! Stamp",
                             "format": "H",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,20€",
                             "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Briar-PPS7SCR-132?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Devoción de Bel",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV05/SV05_ES_142.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 7)"
+                    ],
+                    "code": "TEF142",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil + Play! Stamp",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,20€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Biancas-Devotion-PPS7TEF-142?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 7,
+                    "name": "Exploración de Brock",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_146.png",
+                    "expansion": [
+                        "Juntos de Aventuras",
+                        "Sobre de premio de Play! (serie 7)"
+                    ],
+                    "code": "JTG146",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Brocks-Scouting-V1-JTG146?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp (serie 7)",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,15€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Brocks-Scouting-PPS7JTG-146?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Brocks-Scouting-V1-JTG146?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -10102,134 +10172,6 @@
                 },
                 {
                     "slot": 9,
-                    "name": "Exploración de Brock",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_146.png",
-                    "expansion": [
-                        "Juntos de Aventuras",
-                        "Sobre de premio de Play! (serie 7)"
-                    ],
-                    "code": "JTG146",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Brocks-Scouting-V1-JTG146?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Play! Stamp (serie 7)",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "0,15€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Brocks-Scouting-PPS7JTG-146?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Brocks-Scouting-V1-JTG146?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "number": 38,
-            "cards": [
-                {
-                    "slot": 1,
-                    "name": "Combate Final de Gladio",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_77.png",
-                    "expansion": [
-                        "Oscuridad Absoluta"
-                    ],
-                    "code": "PBL077",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 3,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Gladions-Final-Battle-V1-PBL077?language=1&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Gladions-Final-Battle-V1-PBL077?language=1&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 2,
-                    "name": "Tenacidad de Acromo",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV6PT5/SV6PT5_ES_57.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 6)",
-                        "Sobre de premio de Play! (serie 7)"
-                    ],
-                    "code": "SFA057",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Play! Stamp (serie 6)",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Six/Colresss-Tenacity-V1-PPS6SFA-057?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Play! Stamp (serie 7)",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Colresss-Tenacity-V1-PPS7SHF-057?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
                     "name": "Corin",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV06/SV06_ES_145.png",
                     "expansion": [
@@ -10254,9 +10196,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 37,
+            "cards": [
                 {
-                    "slot": 4,
+                    "slot": 1,
                     "name": "Aventura de Eco",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_165.png",
                     "expansion": [
@@ -10315,13 +10262,14 @@
                     ]
                 },
                 {
-                    "slot": 5,
-                    "name": "Oferta del Teniente Surge",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_120.png",
+                    "slot": 2,
+                    "name": "Tenacidad de Acromo",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV6PT5/SV6PT5_ES_57.png",
                     "expansion": [
-                        "Megaevolución"
+                        "Sobre de premio de Play! (serie 6)",
+                        "Sobre de premio de Play! (serie 7)"
                     ],
-                    "code": "MEG120",
+                    "code": "SFA057",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -10331,12 +10279,115 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon",
-                            "format": "I",
+                            "type": "Uncommon + Play! Stamp (serie 6)",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Six/Colresss-Tenacity-V1-PPS6SFA-057?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp (serie 7)",
+                            "format": "H",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lt-Surges-Bargain-V1-MEG120?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Colresss-Tenacity-V1-PPS7SHF-057?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Atenea del Team Rocket",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_171.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 8)",
+                        "MEGA Dream ex"
+                    ],
+                    "code": "DRI171, m2a 176",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Ariana-PPS8DRI-171?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Japonés",
+                            "type": "Fixed",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEGA-Dream-ex/Team-Rockets-Ariana-m2a176?language=7&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Giovanni del Team Rocket",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_174.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 8)"
+                    ],
+                    "code": "DRI174",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Giovanni-PPS8DRI-174?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 5,
+                    "name": "Petrel del Team Rocket",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_176.png",
+                    "expansion": [
+                        "Rivales Predestinados",
+                        "Sobre de premio de Play! (serie 8)"
+                    ],
+                    "code": "DRI176",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Petrel-PPS8DRI-176?language=4&minCondition=2",
                             "hidden": false
                         },
                         {
@@ -10345,20 +10396,20 @@
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lt-Surges-Bargain-V1-MEG120?language=1&minCondition=2",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Petrel-V1-DRI176?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 6,
-                    "name": "Devoción de Bel",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV05/SV05_ES_142.png",
+                    "name": "Movimiento de Aza",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_90.png",
                     "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
+                        "Sobre de premio de Play! (serie 9)"
                     ],
-                    "code": "TEF142",
+                    "code": "PFL090",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -10368,24 +10419,25 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon + Foil + Play! Stamp",
-                            "format": "H",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Biancas-Devotion-PPS7TEF-142?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Grimsleys-Move-V1-PPS9PFL-090?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 7,
-                    "name": "Estragón",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_85.png",
+                    "name": "Travesura de Zarala",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_113.png",
                     "expansion": [
-                        "Equilibrio Perfecto"
+                        "Megaevolución",
+                        "Sobre de premio de Play! (serie 9)"
                     ],
-                    "code": "POR085",
+                    "code": "MEG113",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -10396,33 +10448,129 @@
                         {
                             "language": "Español",
                             "type": "Uncommon",
-                            "format": "J",
+                            "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 3,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Tarragon-V1-POR085?language=4&minCondition=2",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Acerolas-Mischief-V1-MEG113?language=4&minCondition=2",
                             "hidden": false
                         },
                         {
-                            "language": "Inglés",
-                            "type": "Uncommon",
-                            "format": "J",
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
                             "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Tarragon-V1-POR085?language=1&minCondition=2",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Acerolas-Mischief-PPS9MEG-113?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 8,
-                    "name": "Determinación de Lylia",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_119.png",
+                    "name": "Vitalidad de la Profesora Albora",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV04/SV04_ES_170.png",
                     "expansion": [
-                        "Megaevolución"
+                        "Sobre de premio de Play! (serie 6)"
                     ],
-                    "code": "MEG119",
+                    "code": "PAR170",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "G (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Six/Professor-Sadas-Vitality-PPS6PAR-170?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
+                    "name": "Espíritu de Lucha de Iris",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_149.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 7)"
+                    ],
+                    "code": "JTG149",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Iriss-Fighting-Spirit-PPS7JTG-149?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 38,
+            "cards": [
+                {
+                    "slot": 1,
+                    "name": "Combate Final de Gladio",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_77.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL077",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 3,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Gladions-Final-Battle-V1-PBL077?language=1&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Gladions-Final-Battle-V1-PBL077?language=1&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Actuación de Hiedra",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_81.png",
+                    "expansion": [
+                        "Caos Creciente"
+                    ],
+                    "code": "CRI081",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -10433,21 +10581,250 @@
                         {
                             "language": "Español",
                             "type": "Uncommon",
-                            "format": "I",
+                            "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lillies-Determination-V1-MEG119?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Roxies-Performance-V1-CRI081?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Roxies-Performance-V1-CRI081?language=1&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Perico",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_89.png",
+                    "expansion": [
+                        "Dominio Delta"
+                    ],
+                    "code": "DLR089",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Aarune-V1-DLR089?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Tranquilidad de A. Z.",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_76.png",
+                    "expansion": [
+                        "Caos Creciente"
+                    ],
+                    "code": "CRI076",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/AZs-Tranquility-V1-CRI076?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/AZs-Tranquility-V1-CRI076?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         },
                         {
                             "language": "Inglés",
                             "type": "Uncommon",
-                            "format": "I",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/AZs-Tranquility-V1-CRI076?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 5,
+                    "name": "Inma",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_78.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL078",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lillies-Determination-V1-MEG119?language=1&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Gwynn-V1-PBL078?language=1&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Giso",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_79.png",
+                    "expansion": [
+                        "Caos Creciente"
+                    ],
+                    "code": "CRI079",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Philippe-V1-CRI079?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Philippe-V1-CRI079?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 7,
+                    "name": "Drácena",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_173.png",
+                    "expansion": [
+                        "Chispas Fulgurantes"
+                    ],
+                    "code": "SSP173",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Common",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Drasna-V1-SSP173?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Common + Foil",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Drasna-V1-SSP173?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 8,
+                    "name": "Maquinaciones de Xero",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV6PT5/SV6PT5_ES_64.png",
+                    "expansion": [
+                        "Fábula Sombría"
+                    ],
+                    "code": "SFA064",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon",
+                            "format": "H",
+                            "condition": "",
+                            "price": "~0,05€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Shrouded-Fable/Xerosics-Machinations-V1-SFA064",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
+                    "name": "Plan del Profesor Turo",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV04/SV04_ES_171.png",
+                    "expansion": [
+                        "Brecha Paradójica"
+                    ],
+                    "code": "PAR171",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "G (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Paradox-Rift/Professor-Turos-Scenario-V1-PAR171?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -10524,187 +10901,12 @@
                 },
                 {
                     "slot": 3,
-                    "name": "Vitalidad de la Profesora Albora",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV04/SV04_ES_170.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 6)"
-                    ],
-                    "code": "PAR170",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Play! Stamp",
-                            "format": "G (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Six/Professor-Sadas-Vitality-PPS6PAR-170?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Actuación de Hiedra",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_81.png",
-                    "expansion": [
-                        "Caos Creciente"
-                    ],
-                    "code": "CRI081",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Roxies-Performance-V1-CRI081?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Roxies-Performance-V1-CRI081?language=1&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 5,
-                    "name": "Tranquilidad de A. Z.",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_76.png",
-                    "expansion": [
-                        "Caos Creciente"
-                    ],
-                    "code": "CRI076",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/AZs-Tranquility-V1-CRI076?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/AZs-Tranquility-V1-CRI076?language=4&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/AZs-Tranquility-V1-CRI076?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Giso",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_79.png",
-                    "expansion": [
-                        "Caos Creciente"
-                    ],
-                    "code": "CRI079",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Philippe-V1-CRI079?language=4&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Philippe-V1-CRI079?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 7,
-                    "name": "Inma",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_78.png",
-                    "expansion": [
-                        "Oscuridad Absoluta"
-                    ],
-                    "code": "PBL078",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Gwynn-V1-PBL078?language=1&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 8,
-                    "name": "Travesura de Zarala",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_113.png",
+                    "name": "Oferta del Teniente Surge",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_120.png",
                     "expansion": [
                         "Megaevolución"
                     ],
-                    "code": "MEG113",
+                    "code": "MEG120",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -10716,117 +10918,10 @@
                             "language": "Español",
                             "type": "Uncommon",
                             "format": "I",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Acerolas-Mischief-V1-MEG113?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 9,
-                    "name": "Drácena",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_173.png",
-                    "expansion": [
-                        "Chispas Fulgurantes"
-                    ],
-                    "code": "SSP173",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Drasna-V1-SSP173?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Español",
-                            "type": "Common + Foil",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Drasna-V1-SSP173?language=4&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "number": 40,
-            "cards": [
-                {
-                    "slot": 1,
-                    "name": "Viona",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_79.png",
-                    "expansion": [
-                        "Oscuridad Absoluta"
-                    ],
-                    "code": "PBL079",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Jett-PBL079?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Jett-PBL079?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 2,
-                    "name": "Petrel del Team Rocket",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_176.png",
-                    "expansion": [
-                        "Rivales Predestinados",
-                        "Sobre de premio de Play! (serie 8)"
-                    ],
-                    "code": "DRI176",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Play! Stamp",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "0,10€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Petrel-PPS8DRI-176?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lt-Surges-Bargain-V1-MEG120?language=4&minCondition=2",
                             "hidden": false
                         },
                         {
@@ -10835,35 +10930,8 @@
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Petrel-V1-DRI176?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Aroa",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_114.png",
-                    "expansion": [
-                        "Corona Astral"
-                    ],
-                    "code": "SCR139",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Stellar-Crown/Lacey-V1-SCR139?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lt-Surges-Bargain-V1-MEG120?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -10907,6 +10975,80 @@
                 },
                 {
                     "slot": 5,
+                    "name": "Estragón",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_85.png",
+                    "expansion": [
+                        "Equilibrio Perfecto"
+                    ],
+                    "code": "POR085",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 3,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Tarragon-V1-POR085?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Tarragon-V1-POR085?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Viona",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_79.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL079",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Jett-PBL079?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Jett-PBL079?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 7,
                     "name": "Ciberentusiasta Descifracódigos",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV05/SV05_ES_145.png",
                     "expansion": [
@@ -10944,13 +11086,13 @@
                     ]
                 },
                 {
-                    "slot": 6,
-                    "name": "Espíritu de Lucha de Iris",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_149.png",
+                    "slot": 8,
+                    "name": "Determinación de Lylia",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_119.png",
                     "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
+                        "Megaevolución"
                     ],
-                    "code": "JTG149",
+                    "code": "MEG119",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -10960,18 +11102,28 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon + Play! Stamp",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lillies-Determination-V1-MEG119?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Iriss-Fighting-Spirit-PPS7JTG-149?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Lillies-Determination-V1-MEG119?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
-                    "slot": 7,
+                    "slot": 9,
                     "name": "Recluta del Clan Corrosión",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_81.png",
                     "expansion": [
@@ -10996,9 +11148,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 40,
+            "cards": [
                 {
-                    "slot": 8,
+                    "slot": 1,
                     "name": "Lilette",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_75.png",
                     "expansion": [
@@ -11035,7 +11192,7 @@
                     ]
                 },
                 {
-                    "slot": 9,
+                    "slot": 2,
                     "name": "Matière",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_77.png",
                     "expansion": [
@@ -11060,20 +11217,15 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 41,
-            "cards": [
+                },
                 {
-                    "slot": 1,
-                    "name": "Giovanni del Team Rocket",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_174.png",
+                    "slot": 3,
+                    "name": "Atlas del Team Rocket",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_170.png",
                     "expansion": [
-                        "Sobre de premio de Play! (serie 8)"
+                        "Rivales Predestinados"
                     ],
-                    "code": "DRI174",
+                    "code": "DRI170",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -11083,12 +11235,216 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon + Play! Stamp",
+                            "type": "Uncommon",
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Giovanni-PPS8DRI-174?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Archer-V1-DRI170?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Comefuego",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_89.png",
+                    "expansion": [
+                        "Fuegos Fantasmales"
+                    ],
+                    "code": "PFL089",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Phantasmal-Flames/Firebreather-V1-PFL089?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 5,
+                    "name": "Acris",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_79.png",
+                    "expansion": [
+                        "Equilibrio Perfecto"
+                    ],
+                    "code": "POR079",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Naveen-V1-POR079?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Naveen-V1-POR079?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Ayuda de Nereida",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV06/SV06_ES_155.png",
+                    "expansion": [
+                        "Mascarada Crepuscular"
+                    ],
+                    "code": "TWM155",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Twilight-Masquerade/Lanas-Aid-V1-TWM155?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 7,
+                    "name": "Chica del Centro Pokémon",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_123.png",
+                    "expansion": [
+                        "Megaevolución"
+                    ],
+                    "code": "MEG123",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Common",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Pokemon-Center-Lady-MEG123?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 8,
+                    "name": "Ricardo y Enrica",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_142.png",
+                    "expansion": [
+                        "Juntos de Aventuras"
+                    ],
+                    "code": "JTG142",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Common",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Billy-ONare-JTG142?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
+                    "name": "Surfista",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_200.png",
+                    "expansion": [
+                        "Héroes Ascendentes"
+                    ],
+                    "code": "ASC200",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Common",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Ascended-Heroes/Surfer-V1-ASC200?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 41,
+            "cards": [
+                {
+                    "slot": 1,
+                    "name": "Tomo de Transformación",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_83.png",
+                    "expansion": [
+                        "Caos Creciente"
+                    ],
+                    "code": "CRI083",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Transformation-Tome-CRI083?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -11137,6 +11493,33 @@
                             "price": "0,05€",
                             "stock": 5,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Ultra-Ball-MEG131?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Tarjeta Roja Especial",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_82.png",
+                    "expansion": [
+                        "Caos Creciente"
+                    ],
+                    "code": "CRI082",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "",
+                            "price": "0,05€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Special-Red-Card-V1-CRI082?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -11253,6 +11636,33 @@
                     ]
                 },
                 {
+                    "slot": 7,
+                    "name": "Nota de Intromisión",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_181.png",
+                    "expansion": [
+                        "Chispas Fulgurantes"
+                    ],
+                    "code": "SSP181",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Meddling-Memo-SSP181?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
                     "slot": 8,
                     "name": "Megaseñal",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_121.png",
@@ -11324,13 +11734,13 @@
             "cards": [
                 {
                     "slot": 1,
-                    "name": "Tarjeta Roja Especial",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_82.png",
+                    "name": "Búsqueda de Energía",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_72.png",
                     "expansion": [
-                        "Caos Creciente"
+                        "Equilibrio Perfecto"
                     ],
-                    "code": "CRI082",
-                    "noTrade": true,
+                    "code": "POR072",
+                    "noTrade": false,
                     "reservada": false,
                     "vendida": false,
                     "traded": false,
@@ -11338,13 +11748,23 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "",
-                            "type": "Uncommon",
+                            "language": "Español",
+                            "type": "Common",
                             "format": "J",
-                            "condition": "",
+                            "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Special-Red-Card-V1-CRI082?language=4&minCondition=2",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Energy-Search-POR072?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Common",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Energy-Search-POR072?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -11399,12 +11819,12 @@
                 },
                 {
                     "slot": 3,
-                    "name": "Tomo de Transformación",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_83.png",
+                    "name": "Galette Luminalia",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_78.png",
                     "expansion": [
-                        "Caos Creciente"
+                        "Equilibrio Perfecto"
                     ],
-                    "code": "CRI083",
+                    "code": "POR078",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -11413,13 +11833,13 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Inglés",
+                            "language": "Español",
                             "type": "Uncommon",
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Transformation-Tome-CRI083?language=1&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Lumiose-Galette-POR078?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -11632,20 +12052,15 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 43,
-            "cards": [
+                },
                 {
-                    "slot": 2,
-                    "name": "Nota de Intromisión",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_181.png",
+                    "slot": 9,
+                    "name": "Kit de Investigación",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_171.png",
                     "expansion": [
                         "Chispas Fulgurantes"
                     ],
-                    "code": "SSP181",
+                    "code": "SSP171",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -11659,8 +12074,67 @@
                             "format": "H",
                             "condition": "Near Mint",
                             "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Deduction-Kit-SSP171?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 43,
+            "cards": [
+                {
+                    "slot": 1,
+                    "name": "Walkie-talkie del Team Rocket",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_178.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 8)"
+                    ],
+                    "code": "DRI178",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Meddling-Memo-SSP181?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Transceiver-PPS8DRI-178?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Kit Capturabichos",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV06/SV06_ES_143.png",
+                    "expansion": [
+                        "Mascarada Crepuscular"
+                    ],
+                    "code": "TWM143",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Twilight-Masquerade/Bug-Catching-Set-TWM143?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -11860,12 +12334,12 @@
                 },
                 {
                     "slot": 9,
-                    "name": "Kit de Investigación",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_171.png",
+                    "name": "Reciclaje de Energía",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_164.png",
                     "expansion": [
-                        "Chispas Fulgurantes"
+                        "Rivales Predestinados"
                     ],
-                    "code": "SSP171",
+                    "code": "DRI164",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -11876,11 +12350,21 @@
                         {
                             "language": "Español",
                             "type": "Uncommon",
-                            "format": "H",
+                            "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Deduction-Kit-SSP171?language=4&minCondition=2",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Energy-Recycler-DRI164?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Energy-Recycler-DRI164?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -11892,49 +12376,12 @@
             "cards": [
                 {
                     "slot": 1,
-                    "name": "Búsqueda de Energía",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_72.png",
+                    "name": "Superpoción",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_158.png",
                     "expansion": [
-                        "Equilibrio Perfecto"
+                        "Juntos de Aventuras"
                     ],
-                    "code": "POR072",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Energy-Search-POR072?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Common",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Energy-Search-POR072?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 2,
-                    "name": "Kit Capturabichos",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV06/SV06_ES_143.png",
-                    "expansion": [
-                        "Mascarada Crepuscular"
-                    ],
-                    "code": "TWM143",
+                    "code": "JTG158",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -11945,23 +12392,50 @@
                         {
                             "language": "Español",
                             "type": "Uncommon",
-                            "format": "H",
+                            "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Twilight-Masquerade/Bug-Catching-Set-TWM143?language=4&minCondition=2",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Super-Potion-JTG158?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Fósil Coraza Antiguo",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_72.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL072",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Common",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Antique-Armor-Fossil-PBL072?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 3,
-                    "name": "Walkie-talkie del Team Rocket",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_178.png",
+                    "name": "Entrada Canjeable",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_156.png",
                     "expansion": [
-                        "Sobre de premio de Play! (serie 8)"
+                        "Juntos de Aventuras"
                     ],
-                    "code": "DRI178",
+                    "code": "JTG156",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -11971,12 +12445,39 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon + Play! Stamp",
+                            "type": "Uncommon",
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Transceiver-PPS8DRI-178?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Redeemable-Ticket-JTG156?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Máquina de MT",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_181.png",
+                    "expansion": [
+                        "Rivales Predestinados"
+                    ],
+                    "code": "DRI181",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/TM-Machine-DRI181?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -12180,12 +12681,12 @@
                 },
                 {
                     "slot": 2,
-                    "name": "Floette Ange",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_75.png",
+                    "name": "Máquina Técnica: Involución",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV04/SV04_ES_177.png",
                     "expansion": [
-                        "Caos Creciente"
+                        "Sobre de premio de Play! (serie 6)"
                     ],
-                    "code": "CRI075",
+                    "code": "PAR177",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -12195,44 +12696,24 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon",
-                            "format": "J",
+                            "type": "Uncommon + Foil + Play! Stamp",
+                            "format": "G (no válida en torneos)",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "1€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Ange-Floette-CRI075?language=4&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Ange-Floette-CRI075?language=4&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Ange-Floette-CRI075?language=1&minCondition=2&isReverseHolo=Y",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Six/Technical-Machine-Devolution-PPS6PAR-177?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 3,
-                    "name": "Cantera de Fósiles",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_76.png",
+                    "name": "Repartir Experiencia",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_174.png",
                     "expansion": [
-                        "Oscuridad Absoluta"
+                        "Escarlata y Púrpura"
                     ],
-                    "code": "PBL076",
+                    "code": "SVI174",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -12243,33 +12724,23 @@
                         {
                             "language": "Inglés",
                             "type": "Uncommon",
-                            "format": "J",
+                            "format": "G (no válida en torneos)",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Fossil-Quarry-PBL076?language=1&minCondition=2",
-                            "hidden": false
-                        },
-                        {
-                            "language": "Inglés",
-                            "type": "Uncommon + Foil",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Fossil-Quarry-PBL076?language=1&minCondition=2&isReverseHolo=Y",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Scarlet-Violet/Exp-Share-SVI174?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 4,
-                    "name": "Ruinas Peligrosas",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_127.png",
+                    "name": "Amuleto de Bravura",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV02/SV02_ES_173.png",
                     "expansion": [
-                        "Megaevolución"
+                        "Evoluciones en Paldea"
                     ],
-                    "code": "MEG127",
+                    "code": "PAL173",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -12279,24 +12750,51 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon + Foil",
-                            "format": "I",
+                            "type": "Uncommon",
+                            "format": "G (no válida en torneos)",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Risky-Ruins-MEG127?language=4&minCondition=2&isReverseHolo=Y",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Paldea-Evolved/Bravery-Charm-PAL173?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 5,
-                    "name": "Torre Prisma",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_80.png",
+                    "name": "Chaleco Desafío",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV04/SV04_ES_162.png",
                     "expansion": [
-                        "Caos Creciente"
+                        "Brecha Paradójica"
                     ],
-                    "code": "CRI080",
+                    "code": "PAR162",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "G (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Paradox-Rift/Defiance-Vest-PAR162?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Cinta Vitalidad",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_197.png",
+                    "expansion": [
+                        "Escarlata y Púrpura"
+                    ],
+                    "code": "SVI197",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -12307,40 +12805,11 @@
                         {
                             "language": "Inglés",
                             "type": "Uncommon",
-                            "format": "J",
+                            "format": "G (no válida en torneos)",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Prism-Tower-V1-CRI080?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Ciudad Leudal",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_150.png",
-                    "expansion": [
-                        "Juntos de Aventuras",
-                        "Sobre de premio de Play! (serie 7)",
-                        "Sobre de premio de Play! (serie 8)"
-                    ],
-                    "code": "JTG150",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Uncommon",
-                            "format": "I",
-                            "condition": "",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Scarlet-Violet/Vitality-Band-SVI197?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -12464,40 +12933,13 @@
             "number": 46,
             "cards": [
                 {
-                    "slot": 2,
-                    "name": "Playa Surfera",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_129.png",
+                    "slot": 1,
+                    "name": "Floette Ange",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_75.png",
                     "expansion": [
-                        "Sobre de premio de Play! (serie 8)"
+                        "Caos Creciente"
                     ],
-                    "code": "MEG129",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon + Play! Stamp (serie 8)",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "0,05€",
-                            "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Surfing-Beach-PPS8MEG-129?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Recinto del Festival",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_108.png",
-                    "expansion": [
-                        "Evoluciones Prismáticas"
-                    ],
-                    "code": "PRE108",
+                    "code": "CRI075",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -12508,11 +12950,95 @@
                         {
                             "language": "Español",
                             "type": "Uncommon",
-                            "format": "H",
+                            "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Festival-Grounds-PRE108?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Ange-Floette-CRI075?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Ange-Floette-CRI075?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Ange-Floette-CRI075?language=1&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Cantera de Fósiles",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_76.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL076",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Fossil-Quarry-PBL076?language=1&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon + Foil",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Fossil-Quarry-PBL076?language=1&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Ruinas Peligrosas",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_127.png",
+                    "expansion": [
+                        "Megaevolución"
+                    ],
+                    "code": "MEG127",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Risky-Ruins-MEG127?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]
@@ -12603,7 +13129,176 @@
                     ]
                 },
                 {
+                    "slot": 6,
+                    "name": "Playa Surfera",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_129.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 8)"
+                    ],
+                    "code": "MEG129",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp (serie 8)",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Surfing-Beach-PPS8MEG-129?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
                     "slot": 7,
+                    "name": "Ciudad Leudal",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV09/SV09_ES_150.png",
+                    "expansion": [
+                        "Juntos de Aventuras",
+                        "Sobre de premio de Play! (serie 7)",
+                        "Sobre de premio de Play! (serie 8)"
+                    ],
+                    "code": "JTG150",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon",
+                            "format": "I",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 8,
+                    "name": "Torre Prisma",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_80.png",
+                    "expansion": [
+                        "Caos Creciente"
+                    ],
+                    "code": "CRI080",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Prism-Tower-V1-CRI080?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
+                    "name": "Recinto del Festival",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_108.png",
+                    "expansion": [
+                        "Evoluciones Prismáticas"
+                    ],
+                    "code": "PRE108",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Festival-Grounds-PRE108?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 47,
+            "cards": [
+                {
+                    "slot": 1,
+                    "name": "Pueblo Altamía",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV02/SV02_ES_171.png",
+                    "expansion": [
+                        "Evoluciones en Paldea"
+                    ],
+                    "code": "PAL171",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Inglés",
+                            "type": "Uncommon",
+                            "format": "G (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Paldea-Evolved/Artazon-PAL171?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Laboratorio Metálico Total",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV05/SV05_ES_148.png",
+                    "expansion": [
+                        "Cyber Judge"
+                    ],
+                    "code": "sv5M 070",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Japonés",
+                            "type": "Uncommon",
+                            "format": "H (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Cyber-Judge/Full-Metal-Lab-sv5M070?language=7&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
                     "name": "Energía del Team Rocket",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_182.png",
                     "expansion": [
@@ -12630,10 +13325,6 @@
                     ]
                 }
             ]
-        },
-        {
-            "number": 47,
-            "cards": []
         },
         {
             "number": 48,

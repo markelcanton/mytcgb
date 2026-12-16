@@ -1893,10 +1893,11 @@
                     "name": "Aroa",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_114.png",
                     "expansion": [
-                        "Evoluciones Prismáticas"
+                        "Evoluciones Prismáticas",
+                        "Corona Astral"
                     ],
-                    "code": "PRE114",
-                    "noTrade": true,
+                    "code": "PRE114, SCR139",
+                    "noTrade": false,
                     "reservada": false,
                     "vendida": false,
                     "traded": false,
@@ -1905,13 +1906,23 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Uncommon",
+                            "type": "Uncommon (SCR)",
                             "format": "H",
                             "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Lacey-V1-PRE114?language=4&minCondition=2",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Stellar-Crown/Lacey-V1-SCR139?language=4&minCondition=2",
                             "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon (PRE)",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Lacey-V1-PRE114?language=4&minCondition=2",
+                            "hidden": true
                         }
                     ]
                 },
@@ -2107,9 +2118,9 @@
                             "type": "Common + Play! Stamp",
                             "format": "I",
                             "condition": "Near Mint",
-                            "price": "",
+                            "price": "0,10€",
                             "stock": 1,
-                            "cardmarket-link": "",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Ralts-PPS9MEG-058?language=4&minCondition=2",
                             "hidden": true
                         }
                     ]
