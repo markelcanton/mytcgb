@@ -689,9 +689,6 @@
     gap: 15px;
 }
 
-/* =========================================================
-   DISEÑO MODAL DE VARIANTES (#variant-detail-modal)
-   ========================================================= */
 .variant-modal-shell {
     max-width: 560px;
     background: linear-gradient(180deg, #161b22 0%, #0d1117 100%);
