@@ -1110,14 +1110,20 @@ function renderGenericSelectorContent(filterText = '') {
                 if (!opt) return false;
 
                 const isHidden = opt.hasAttribute('hidden');
-                const name = album.name;
-                const dataId = album.id;
+                const name = (album.name || '').trim().toLowerCase();
+                const dataId = (album.id || '').trim().toLowerCase();
+                const normalizedQuery = (filterText || '').trim().toLowerCase();
 
-                if (isEditorPage || !isHidden) {
-                    return name.toLowerCase().includes(filterText) || dataId.toLowerCase().includes(filterText);
-                } else {
-                    return filterText !== '' && (name.toLowerCase().includes(filterText) || dataId.toLowerCase().includes(filterText));
+                if (isEditorPage) {
+                    return !normalizedQuery || name.includes(normalizedQuery) || dataId.includes(normalizedQuery);
                 }
+
+                if (!isHidden) {
+                    return !normalizedQuery || name.includes(normalizedQuery) || dataId.includes(normalizedQuery);
+                }
+
+                if (!normalizedQuery) return false;
+                return normalizedQuery === dataId || normalizedQuery === name;
             });
 
             if (visibleAlbums.length === 0) {

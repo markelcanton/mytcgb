@@ -8,10 +8,11 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/binders.css">
     <link rel="stylesheet" href="css/wishlist.css">
+    <script src="js/theme.js"></script>
 </head>
 <body>
     <header>
-        <img src="img/logo/exp.png" alt="Logotipo de myptcgb">
+        <img src="img/logo/exp.png" alt="Logotipo de mytcgb">
         <nav class="nav-buttons">
             <a href="" class="active">Inicio</a>
             <a href="about">Créditos</a>
@@ -29,9 +30,9 @@
             <div class="binder-controls">
                 <div class="album-select-container">
                     <span>Álbum:</span>
-                    <button type="button" id="open-album-modal-btn" class="editor-input" style="cursor: pointer; font-weight: bold; background: #0d1117; color: white; border: 1px solid #30363d; border-radius: 6px; padding: 8px 12px; display: flex; align-items: center; justify-content: space-between; width: 100%;">
+                    <button type="button" id="open-album-modal-btn" class="editor-input" style="cursor: pointer; font-weight: bold; border-radius: 6px; padding: 8px 12px; display: flex; align-items: center; justify-content: space-between; width: 100%;">
                         <span id="album-selected-name">Gamegenic (2x2)</span>
-                        <span style="font-size: 10px; color: #8b949e;">▼</span>
+                        <span style="font-size: 10px; opacity: 0.75;">▼</span>
                     </button>
 
                     <select id="album-select" style="display: none;">
@@ -77,7 +78,7 @@
             <div id="modal-body" class="modal-grid"></div>
         </div>
     </div>
-    
+
     <div id="variant-detail-modal" class="modal-overlay" style="display: none; z-index: 2500;">
         <div class="editor-modal-content variant-modal-shell">
             <div class="editor-modal-header variant-modal-header">
@@ -87,7 +88,6 @@
                 </div>
                 <span id="close-variant-modal" class="close-btn-editor">&times;</span>
             </div>
-
             <div id="variant-boxes-container" class="editor-modal-body variant-boxes-list"></div>
         </div>
     </div>
@@ -98,7 +98,7 @@
                 <h2>Búsqueda avanzada:</h2>
                 <span id="close-search-modal" class="close-btn-editor">&times;</span>
             </div>
-            
+
             <div class="editor-modal-body">
                 <div class="editor-section">
                     <div class="form-group">
@@ -182,14 +182,11 @@
             </div>
             <div class="editor-modal-body" style="display:flex; flex-direction:column; gap:12px;">
                 <input type="text" id="generic-search-input" class="editor-input" placeholder="Buscar..." autocomplete="off">
-                
-                <div id="set-tabs-container" style="display:flex; gap:8px; flex-wrap:wrap; border-bottom: 1px solid #21262d; padding-bottom: 8px;"></div>
-
+                <div id="set-tabs-container" style="display:flex; gap:8px; flex-wrap:wrap; border-bottom: 1px solid var(--binder-border-soft); padding-bottom: 8px;"></div>
                 <div id="series-select-wrapper" style="display:flex; flex-direction:column; gap:4px;">
-                    <label id="series-label-text" style="font-size: 13px; color: #8b949e; font-weight: bold;">Serie:</label>
+                    <label id="series-label-text" style="font-size: 13px; color: var(--binder-muted); font-weight: bold;">Serie:</label>
                     <select id="series-dropdown-select" class="editor-input" style="cursor: pointer; margin: 0;"></select>
                 </div>
-
                 <div id="generic-grid-container" style="display:grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap:10px; overflow-y:auto; padding-right:4px; flex:1;"></div>
             </div>
             <div class="editor-modal-footer">
@@ -205,8 +202,8 @@
                 <span id="close-results-modal" class="close-btn-editor">&times;</span>
             </div>
             <div class="editor-modal-body">
-                <div class="sort-controls-container" style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px; background: #0d1117; padding: 10px 14px; border-radius: 8px; border: 1px solid #21262d;">
-                    <label for="search-sort-select" style="font-size: 13px; color: #8b949e; font-weight: bold; white-space: nowrap;">Ordenar por:</label>
+                <div class="sort-controls-container" style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px; background: var(--binder-input); padding: 10px 14px; border-radius: 8px; border: 1px solid var(--binder-border-soft);">
+                    <label for="search-sort-select" style="font-size: 13px; color: var(--binder-muted); font-weight: bold; white-space: nowrap;">Ordenar por:</label>
                     <select id="search-sort-select" class="editor-input" style="flex: 1; margin: 0; cursor: pointer;">
                         <option value="page-asc" selected>Página y slot (de menor a mayor)</option>
                         <option value="page-desc">Página y slot (de mayor a menor)</option>
