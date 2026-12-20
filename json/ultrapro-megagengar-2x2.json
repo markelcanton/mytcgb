@@ -1056,12 +1056,68 @@
         {
             "number": 13,
             "jumbo": true,
-            "cards": []
+            "cards": [
+                {
+                    "slot": 1,
+                    "name": "Zeraora V-ASTRO",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSHP/SWSHP_ES_SWSH265.png",
+                    "expansion": [
+                        "SWSH Black Star Promos"
+                    ],
+                    "code": "SWSH265",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Jumbo",
+                            "format": "F (no válida en torneos)",
+                            "condition": "",
+                            "price": "~2€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/SWSH-Black-Star-Promos/Zeraora-VSTAR-V2-SWSH265?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
         },
         {
             "number": 14,
             "jumbo": true,
-            "cards": []
+            "cards": [
+                {
+                    "slot": 1,
+                    "name": "Lucario ex",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_51.png",
+                    "expansion": [
+                        "Evoluciones Prismáticas"
+                    ],
+                    "code": "PRE051",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Jumbo",
+                            "format": "H (no válida en torneos)",
+                            "condition": "",
+                            "price": "~2€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions-Additionals/Lucario-ex-V2-xPRE051?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
         },
         {
             "number": 15,
@@ -1958,7 +2014,8 @@
                     "name": "Gastly",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_48.png",
                     "expansion": [
-                        "Equilibrio Perfecto"
+                        "Equilibrio Perfecto",
+                        "Sobre de premio de Play! (serie 9)"
                     ],
                     "code": "POR048",
                     "noTrade": false,
@@ -1986,6 +2043,16 @@
                             "price": "0,05€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Gastly-POR048?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Common + Play! Stamp (serie 9)",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Gastly-PPS9POR-048?language=4&minCondition=2",
                             "hidden": true
                         }
                     ]
@@ -2022,7 +2089,7 @@
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,02€",
-                            "stock": 1,
+                            "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Haunter-PPS9POR-049?language=4&minCondition=2",
                             "hidden": false
                         }

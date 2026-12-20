@@ -13,7 +13,8 @@
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/MEE/MEE_ES_1.png",
                     "expansion": [
                         "Sobre de premio de Play! (serie 7)",
-                        "Sobre de premio de Play! (serie 8)"
+                        "Sobre de premio de Play! (serie 8)",
+                        "Sobre de premio de Play! (serie 9)"
                     ],
                     "code": "MEE001, SVE009",
                     "noTrade": false,
@@ -29,9 +30,9 @@
                             "format": "Regulación estándar",
                             "condition": "Near Mint",
                             "price": "1€",
-                            "stock": 0,
+                            "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Basic-Grass-Energy-V2-PPS8MEE-001?language=4&minCondition=2",
-                            "hidden": true
+                            "hidden": false
                         },
                         {
                             "language": "Español",
@@ -852,33 +853,6 @@
                 },
                 {
                     "slot": 3,
-                    "name": "Sliggoo",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_95.png",
-                    "expansion": [
-                        "Caos Creciente"
-                    ],
-                    "code": "CRI095",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "IR",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "3€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Sliggoo-V2-CRI094?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
                     "name": "Armarouge",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_86.png",
                     "expansion": [
@@ -900,6 +874,33 @@
                             "price": "4€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Armarouge-V2-PBL086?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Manectric",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_89.png",
+                    "expansion": [
+                        "Oscuridad Absoluta"
+                    ],
+                    "code": "PBL089",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "IR",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "4,50€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Manectric-V2-PBL089?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -938,39 +939,12 @@
                 },
                 {
                     "slot": 2,
-                    "name": "Chespin",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_87.png",
+                    "name": "Sliggoo",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_95.png",
                     "expansion": [
                         "Caos Creciente"
                     ],
-                    "code": "CRI087",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "IR",
-                            "format": "J",
-                            "condition": "",
-                            "price": "~4€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Chespin-V2-CRI087?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Manectric",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_89.png",
-                    "expansion": [
-                        "Oscuridad Absoluta"
-                    ],
-                    "code": "PBL089",
+                    "code": "CRI095",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -979,19 +953,19 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Español",
+                            "language": "Inglés",
                             "type": "IR",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "4,50€",
+                            "price": "3€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Manectric-V2-PBL089?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chaos-Rising/Sliggoo-V2-CRI094?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
-                    "slot": 4,
+                    "slot": 3,
                     "name": "Dhelmise",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_91.png",
                     "expansion": [
@@ -1016,14 +990,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 18,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 4,
                     "name": "Toucannon",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_94.png",
                     "expansion": [
@@ -1050,6 +1019,10 @@
                     ]
                 }
             ]
+        },
+        {
+            "number": 18,
+            "cards": []
         },
         {
             "number": 19,
@@ -1173,7 +1146,7 @@
                             "price": "2€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Gengar-PPS9POR-050?language=4&minCondition=2",
-                            "hidden": true
+                            "hidden": false
                         }
                     ]
                 }
@@ -1214,27 +1187,16 @@
                     "name": "Mega-Gardevoir ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_60.png",
                     "expansion": [
-                        "Megaevolución",
                         "Sobre de premio de Play! (serie 8)"
                     ],
                     "code": "MEG060",
-                    "noTrade": false,
-                    "reservada": true,
+                    "noTrade": true,
+                    "reservada": false,
                     "vendida": false,
                     "traded": false,
                     "noDisponible": false,
                     "conseguida": false,
                     "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "0,17€",
-                            "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Mega-Gardevoir-ex-V1-MEG060?language=4&minCondition=2",
-                            "hidden": true
-                        },
                         {
                             "language": "Español",
                             "type": "Double Rare + Play! Stamp",
@@ -1735,6 +1697,33 @@
                 },
                 {
                     "slot": 3,
+                    "name": "Kyurem ex",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ZSV10PT5/ZSV10PT5_ES_28.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 8)"
+                    ],
+                    "code": "BLK028",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Double Rare + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "1€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Kyurem-ex-PPS8BLK-028?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
                     "name": "Farigiraf ex [Teracristal]",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV05/SV05_ES_108.png",
                     "expansion": [],
@@ -1754,33 +1743,6 @@
                             "price": "1€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Blade-Awakening/Farigiraf-ex-V1-CSV7C141?language=6&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Mega-Skarmory ex",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME03/ME03_ES_55.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 9)"
-                    ],
-                    "code": "POR055",
-                    "noTrade": false,
-                    "reservada": true,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare + Play! Stamp",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "~2,50€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Mega-Skarmory-ex-PPS9POR-055?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -1819,6 +1781,33 @@
                 },
                 {
                     "slot": 2,
+                    "name": "Regirock ex",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_101.png",
+                    "expansion": [
+                        "Glory of Team Rocket"
+                    ],
+                    "code": "sv10 055",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Coreano",
+                            "type": "Double Rare",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,20€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/The-Glory-of-Team-Rocket/Regirock-ex-V1-sv10055?language=10&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
                     "name": "Mega-Manectric ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_50.png",
                     "expansion": [
@@ -1845,7 +1834,7 @@
                     ]
                 },
                 {
-                    "slot": 3,
+                    "slot": 4,
                     "name": "Gourgeist ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_41.png",
                     "expansion": [
@@ -1870,9 +1859,14 @@
                             "hidden": false
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "number": 32,
+            "cards": [
                 {
-                    "slot": 4,
+                    "slot": 1,
                     "name": "Mega-Gallade ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_48.png",
                     "expansion": [
@@ -1897,14 +1891,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 32,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 2,
                     "name": "Morpeko ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_55.png",
                     "expansion": [
@@ -1931,7 +1920,50 @@
                     ]
                 },
                 {
-                    "slot": 2,
+                    "slot": 3,
+                    "name": "Talonflame ex",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_88.png",
+                    "expansion": [
+                        "Dominio Delta",
+                        "Storm Emeralda"
+                    ],
+                    "code": "DLR088, m6 062",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Double Rare",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "5€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Talonflame-ex-V1-DLR088?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Japonés",
+                            "type": "Double Rare",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "1€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Storm-Emeralda/Talonflame-ex-V1-m6062?language=7&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 33,
+            "cards": [
+                {
+                    "slot": 1,
                     "name": "Mega-Excadrill ex",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_65.png",
                     "expansion": [
@@ -1966,12 +1998,35 @@
                             "hidden": false
                         }
                     ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Mega-Golisopod ex",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_11.png",
+                    "expansion": [
+                        "Storm Emeralda"
+                    ],
+                    "code": "m6 009",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Japonés",
+                            "type": "Double Rare",
+                            "format": "J (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "1€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Storm-Emeralda/Mega-Golisopod-ex-V1-m6009?language=7&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
                 }
             ]
-        },
-        {
-            "number": 33,
-            "cards": []
         },
         {
             "number": 34,
@@ -2005,6 +2060,38 @@
                 },
                 {
                     "slot": 2,
+                    "name": "Atlas del Team Rocket",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_223.png",
+                    "expansion": [
+                        "Glory of Team Rocket"
+                    ],
+                    "code": "sv10 123",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Coreano",
+                            "type": "Ultra Rare",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/The-Glory-of-Team-Rocket/Team-Rockets-Archer-V2-sv10120?language=10&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "number": 35,
+            "cards": [
+                {
+                    "slot": 1,
                     "name": "Matière",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_107.png",
                     "expansion": [
@@ -2029,14 +2116,9 @@
                             "hidden": false
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "number": 35,
-            "cards": [
+                },
                 {
-                    "slot": 1,
+                    "slot": 2,
                     "name": "Recuperación de Energía",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME04/ME04_ES_108.png",
                     "expansion": [
@@ -2096,19 +2178,19 @@
                             "type": "Rare + Foil + Play! Stamp",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
+                            "price": "2€",
+                            "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Growing-G-Energy-V2-PPS9POR-087?language=4&minCondition=2",
-                            "hidden": true
+                            "hidden": false
                         },
                         {
                             "language": "Español",
-                            "type": "Rare",
+                            "type": "Rare (no holo)",
                             "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,02€",
+                            "price": "3€",
                             "stock": 2,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order/Growing-G-Energy-POR086?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Perfect-Order-Additionals/Growing-G-Energy-xPOR086?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
