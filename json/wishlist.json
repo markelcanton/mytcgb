@@ -222,11 +222,11 @@
                 {
                     "slot": 9,
                     "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/DP6/DP6_ES_117.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/BW8/BW8_ES_76.png",
                     "expansion": [
-                        "Despertar de las Leyendas"
+                        "Tormenta Plasma"
                     ],
-                    "code": "LA 117",
+                    "code": "PLS 76",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -239,9 +239,9 @@
                             "type": "",
                             "format": "",
                             "condition": "Mejor estado a ser posible",
-                            "price": "El precio en Español e Inglés (vía Cardmarket) oscila los 0,05€-0,20€",
+                            "price": "El precio en Español e Inglés (vía Cardmarket) oscila los 0,10€-0,30€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Legends-Awakened/Riolu-Lv11-LA117?language=1,4&minCondition=3",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Plasma-Storm/Riolu-PLS76?language=1,4&minCondition=3",
                             "hidden": false
                         }
                     ]
@@ -301,33 +301,6 @@
                             "price": "El precio en Español e Inglés (vía Cardmarket) oscila los 0,10€-0,30€",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Next-Destinies/Riolu-NXD63?language=1,4&minCondition=3",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/BW8/BW8_ES_76.png",
-                    "expansion": [
-                        "Tormenta Plasma"
-                    ],
-                    "code": "PLS 76",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español o Inglés preferiblemente",
-                            "type": "",
-                            "format": "",
-                            "condition": "Mejor estado a ser posible",
-                            "price": "El precio en Español e Inglés (vía Cardmarket) oscila los 0,10€-0,30€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Plasma-Storm/Riolu-PLS76?language=1,4&minCondition=3",
                             "hidden": false
                         }
                     ]
@@ -1361,12 +1334,66 @@
                             "hidden": false
                         }
                     ]
+                },
+                {
+                    "slot": 9,
+                    "name": "SmartRotom",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH35/SWSH35_ES_64.png",
+                    "expansion": [
+                        "Camino de Campeones"
+                    ],
+                    "code": "CPA 64",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español o Inglés preferiblemente",
+                            "type": "",
+                            "format": "",
+                            "condition": "Mejor estado posible",
+                            "price": "El precio en ambas está sobre ~0,10€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Champions-Path/Rotom-Phone-CPA64?language=1,4&minCondition=3",
+                            "hidden": false
+                        }
+                    ]
                 }
             ]
         },
         {
             "number": 9,
             "cards": [
+                {
+                    "slot": 1,
+                    "name": "Rotom Frío",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM5/SM5_ES_41.png",
+                    "expansion": [
+                        "Ultraprisma"
+                    ],
+                    "code": "UPR 41",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español o Inglés preferiblemente",
+                            "type": "",
+                            "format": "",
+                            "condition": "Busco cualquier carta de Rotom Frío (en el mejor estado posible)",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
+                },
                 {
                     "slot": 2,
                     "name": "Quaxwell",
@@ -1468,87 +1495,6 @@
                             "type": "",
                             "format": "",
                             "condition": "Mejor estado a ser posible",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "SmartRotom",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH35/SWSH35_ES_64.png",
-                    "expansion": [
-                        "Camino de Campeones"
-                    ],
-                    "code": "CPA 64",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español o Inglés preferiblemente",
-                            "type": "",
-                            "format": "",
-                            "condition": "Mejor estado posible",
-                            "price": "El precio en ambas está sobre ~0,10€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Champions-Path/Rotom-Phone-CPA64?language=1,4&minCondition=3",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 7,
-                    "name": "Rotom Calor",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV4PT5/SV4PT5_ES_13.png",
-                    "expansion": [
-                        "Destinos de Paldea"
-                    ],
-                    "code": "PAF013",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español o Inglés preferiblemente",
-                            "type": "",
-                            "format": "",
-                            "condition": "Busco cualquier carta de Rotom Calor (en el mejor estado posible)",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 8,
-                    "name": "Rotom Frío",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM5/SM5_ES_41.png",
-                    "expansion": [
-                        "Ultraprisma"
-                    ],
-                    "code": "UPR 41",
-                    "noTrade": false,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español o Inglés preferiblemente",
-                            "type": "",
-                            "format": "",
-                            "condition": "Busco cualquier carta de Rotom Frío (en el mejor estado posible)",
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "",
