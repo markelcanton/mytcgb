@@ -87,12 +87,13 @@
                 {
                     "slot": 4,
                     "name": "Charmander",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_20.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_11.png",
                     "expansion": [
-                        "Héroes Ascendentes"
+                        "Sobre de premio de Play! (serie 9)",
+                        "Inferno X"
                     ],
-                    "code": "ASC020",
-                    "noTrade": true,
+                    "code": "PFL011, m2 011",
+                    "noTrade": false,
                     "reservada": false,
                     "vendida": false,
                     "traded": false,
@@ -101,12 +102,22 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Common + Foil",
-                            "format": "J",
+                            "type": "Common + Play! Stamp",
+                            "format": "I",
                             "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Ascended-Heroes/Charmander-ASC020?language=1&minCondition=2",
+                            "price": "0,50€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Charmander-V1-PPS9PFL-011?language=4&minCondition=2",
+                            "hidden": true
+                        },
+                        {
+                            "language": "Coreano",
+                            "type": "Common",
+                            "format": "I (no válidas en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Inferno-X/Charmander-m2011?language=10&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -621,10 +632,11 @@
                     "name": "Piplup",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_27.png",
                     "expansion": [
-                        "Fuegos Fantasmales"
+                        "Fuegos Fantasmales",
+                        "Inferno X"
                     ],
-                    "code": "PFL027",
-                    "noTrade": true,
+                    "code": "PFL027, m2 027",
+                    "noTrade": false,
                     "reservada": false,
                     "vendida": false,
                     "traded": false,
@@ -639,6 +651,16 @@
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Phantasmal-Flames/Piplup-V1-PFL027?language=4&minCondition=2",
+                            "hidden": true
+                        },
+                        {
+                            "language": "Coreano",
+                            "type": "Common",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,02€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Inferno-X/Piplup-V1-m2027?language=10&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -1914,12 +1936,39 @@
                 },
                 {
                     "slot": 2,
-                    "name": "Vínculo Espiritual de Gardevoir",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/XY5/XY5_ES_130.png",
+                    "name": "Eevee",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_78.png",
                     "expansion": [
-                        "Duelos Primigenios"
+                        "Dominio Delta"
                     ],
-                    "code": "PRC 130",
+                    "code": "DLR078",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Common",
+                            "format": "J",
+                            "condition": "",
+                            "price": "~0,02€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Eevee-V1-DLR078?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Floragato",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_13.png",
+                    "expansion": [
+                        "Dominio Delta"
+                    ],
+                    "code": "DLR013",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -1930,38 +1979,11 @@
                         {
                             "language": "",
                             "type": "Uncommon + Foil",
-                            "format": "XY (no válida en torneos)",
+                            "format": "J",
                             "condition": "",
-                            "price": "~5€",
+                            "price": "~0,02€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Primal-Clash/Gardevoir-Spirit-Link-PRC130?language=4&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Popplio",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM1/SM1_ES_39.png",
-                    "expansion": [
-                        "Colección de McDonald's 2017"
-                    ],
-                    "code": "MCD17 4",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Promo + Foil",
-                            "format": "Sol y Luna (no válidas en torneos)",
-                            "condition": "",
-                            "price": "~2,50€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/McDonalds-Collection-2017/Popplio-MCD174?language=4&minCondition=2&isReverseHolo=Y",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Floragato-DLR013?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]
@@ -2132,648 +2154,27 @@
         },
         {
             "number": 12,
-            "cards": [
-                {
-                    "slot": 1,
-                    "name": "Riolu Lv.11",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/DP6/DP6_ES_117.png",
-                    "expansion": [],
-                    "code": "HRDK",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Fixed",
-                            "format": "DP (no válida en torneos)",
-                            "condition": "",
-                            "price": "~3€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Heatran-vs-Regigigas-Deck-Kit/Riolu-Lv11-HRDK?language=7&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 2,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH9/SWSH9_ES_78.png",
-                    "expansion": [
-                        "Astros Brillantes"
-                    ],
-                    "code": "BRS078",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Common",
-                            "format": "F (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Brilliant-Stars/Riolu-BRS078?language=1&minCondition=2&isReverseHolo=N",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH12PT5/SWSH12PT5_ES_71.png",
-                    "expansion": [
-                        "Cenit Supremo"
-                    ],
-                    "code": "CRZ071",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Common",
-                            "format": "F (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Crown-Zenith/Riolu-V1-CRZ071?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_112.png",
-                    "expansion": [
-                        "Escarlata y Púrpura"
-                    ],
-                    "code": "SVI112",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Common",
-                            "format": "G (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Scarlet-Violet/Riolu-SVI112?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 5,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_113.png",
-                    "expansion": [
-                        "Escarlata y Púrpura"
-                    ],
-                    "code": "SVI113",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "G (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Scarlet-Violet/Riolu-V1-SVI113?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_50.png",
-                    "expansion": [
-                        "Evoluciones Prismáticas"
-                    ],
-                    "code": "PRE050",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Riolu-PRE050?language=4&minCondition=2&isReverseHolo=N",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 7,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_76.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 9)"
-                    ],
-                    "code": "MEG076",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common + Foil + Play! Stamp",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Riolu-PPS9MEG-076?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 8,
-                    "name": "Riolu",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/MEP/MEP_ES_10.png",
-                    "expansion": [
-                        "MEP Black Star Promos"
-                    ],
-                    "code": "MEP010",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Promo",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEP-Black-Star-Promos/Riolu-V1-MEP010?language=4&minCondition=2&isReverseHolo=N",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 9,
-                    "name": "Riolu",
-                    "image": "https://images.tcggo.com/tcggo/storage/87825/riolu-m7-044-aura-seeker.png",
-                    "expansion": [
-                        "Aura Seeker"
-                    ],
-                    "code": "m7 044",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Common",
-                            "format": "J (no válida en torneos)",
-                            "condition": "",
-                            "price": "~0,02€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Aura-Seeker/Riolu-V1-m7044?language=7&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                }
-            ]
+            "cards": []
         },
         {
             "number": 13,
-            "cards": [
-                {
-                    "slot": 1,
-                    "name": "Riolu",
-                    "image": "https://images.tcggo.com/tcggo/storage/87766/riolu-m7-085-aura-seeker.jpg",
-                    "expansion": [
-                        "Aura Seeker"
-                    ],
-                    "code": "m7 085",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "IR",
-                            "format": "J (no válida en torneos)",
-                            "condition": "",
-                            "price": "~4€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Aura-Seeker/Riolu-V2-m785?language=7&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                }
-            ]
+            "cards": []
         },
         {
             "number": 14,
-            "cards": [
-                {
-                    "slot": 1,
-                    "name": "Lucario Nv. 35",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/DP6/DP6_ES_61.png",
-                    "expansion": [],
-                    "code": "HRDK",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Fixed",
-                            "format": "DP (no válida en torneos)",
-                            "condition": "",
-                            "price": "~130€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Heatran-vs-Regigigas-Deck-Kit/Lucario-Lv35-HRDK?language=7&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 2,
-                    "name": "Lucario V",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH10/SWSH10_ES_78.png",
-                    "expansion": [
-                        "Starter Set VSTAR Lucario"
-                    ],
-                    "code": "sLL 4",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Fixed",
-                            "format": "F (no válida en torneos)",
-                            "condition": "",
-                            "price": "~2,50€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Sword-Shield-Starter-Set-Lucario-VSTAR/Lucario-V-sLL004?language=7&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Lucario",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV01/SV01_ES_114.png",
-                    "expansion": [
-                        "Escarlata y Púrpura"
-                    ],
-                    "code": "SVI114",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "G (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Scarlet-Violet/Lucario-V1-SVI114?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Lucario ex",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV07/SV07_ES_82.png",
-                    "expansion": [
-                        "Corona Astral"
-                    ],
-                    "code": "SCR082",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Stellar-Crown/Lucario-ex-SCR082?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 5,
-                    "name": "Lucario ex",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_51.png",
-                    "expansion": [
-                        "Evoluciones Prismáticas"
-                    ],
-                    "code": "PRE051",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Double Rare",
-                            "format": "H",
-                            "condition": "",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Lucario-ex-PRE051",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Mega-Lucario ex",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_77.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 9)"
-                    ],
-                    "code": "MEG077",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare + Play! Stamp",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Mega-Lucario-ex-PPS9MEG-077",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 7,
-                    "name": "Lucario",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/30TH/30TH_ES_83.png",
-                    "expansion": [
-                        "Celebración 30.º Aniversario"
-                    ],
-                    "code": "30C083",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Common",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/30th-Celebration/Lucario-30C083?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                }
-            ]
+            "cards": []
         },
         {
             "number": 15,
             "cards": [
                 {
-                    "slot": 1,
-                    "name": "Zeraora",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM10/SM10_ES_60.png",
-                    "expansion": [
-                        "Vínculos Indestructibles"
-                    ],
-                    "code": "UNB 60",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Rare",
-                            "format": "Sol y Luna (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Unbroken-Bonds/Zeraora-UNB60?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
                     "slot": 2,
-                    "name": "Zeraora",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV05/SV05_ES_57.png",
+                    "name": "Charjabug Radiante",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH12PT5/SWSH12PT5_ES_51.png",
                     "expansion": [
-                        "Fuerzas Temporales"
+                        "VSTAR Universe"
                     ],
-                    "code": "TEF057",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Uncommon",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Temporal-Forces/Zeraora-TEF057?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Zeraora",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV07/SV07_ES_55.png",
-                    "expansion": [
-                        "Corona Astral"
-                    ],
-                    "code": "SCR055",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Rare",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Stellar-Crown/Zeraora-V1-SCR055?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Zeraora",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV07/SV07_ES_151.png",
-                    "expansion": [
-                        "Stella Miracle"
-                    ],
-                    "code": "sv7 109",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "IR",
-                            "format": "IR",
-                            "condition": "",
-                            "price": "~2€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Stellar-Miracle/Zeraora-V2-sv7109?language=10&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 5,
-                    "name": "Zeraora",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_78.png",
-                    "expansion": [
-                        "Rivales Predestinados",
-                        "Sobre de premio de Play! (serie 9)"
-                    ],
-                    "code": "DRI078",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Rare",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Zeraora-DRI078",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Mega-Zeraora ex",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_27.png",
-                    "expansion": [
-                        "Oscuridad Absoluta"
-                    ],
-                    "code": "PBL027",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare",
-                            "format": "J",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Mega-Zeraora-ex-V1-PBL027?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 7,
-                    "name": "Mega-Zeraora ex",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_98.png",
-                    "expansion": [
-                        "Oscuridad Absoluta"
-                    ],
-                    "code": "PBL098",
+                    "code": "s12a 039",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -2784,23 +2185,23 @@
                         {
                             "language": "",
                             "type": "Ultra Rare",
-                            "format": "J",
+                            "format": "F (no válida en torneos)",
                             "condition": "",
-                            "price": "0,02€",
+                            "price": "~0,10€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Mega-Zeraora-ex-V2-PBL098?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/VSTAR-Universe/Radiant-Charjabug-s12a039?language=7&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
-                    "slot": 8,
-                    "name": "Zeraora",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/30TH/30TH_ES_57.png",
+                    "slot": 3,
+                    "name": "Toxtricity",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH8/SWSH8_ES_108.png",
                     "expansion": [
-                        "Celebración 30.º Aniversario"
+                        "VSTAR Universe"
                     ],
-                    "code": "30C057",
+                    "code": "s12a 044",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -2810,12 +2211,174 @@
                     "variants": [
                         {
                             "language": "",
-                            "type": "Common",
-                            "format": "J",
+                            "type": "Fixed",
+                            "format": "E (no válida en torneos)",
                             "condition": "",
-                            "price": "0,02€",
+                            "price": "~0,05€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/30th-Celebration/Zeraora-30C057?language=1&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/VSTAR-Universe/Toxtricity-V1-s12a044?language=7&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
+                    "name": "Gholdengo",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV4PT5/SV4PT5_ES_67.png",
+                    "expansion": [
+                        "Destinos de Paldea"
+                    ],
+                    "code": "PAF067",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Rare",
+                            "format": "G (no válida en torneos)",
+                            "condition": "",
+                            "price": "~0,05€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Paldean-Fates/Gholdengo-PAF067?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 5,
+                    "name": "Lokix",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV04/SV04_ES_122.png",
+                    "expansion": [
+                        "Brecha Paradójica"
+                    ],
+                    "code": "PAR122",
+                    "noTrade": false,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Rare",
+                            "format": "G (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Paradox-Rift/Lokix-V1-PAR122?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Absol",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH10/SWSH10_ES_97.png",
+                    "expansion": [
+                        "VSTAR Universe"
+                    ],
+                    "code": "s12a 083",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Fixed",
+                            "format": "F (no válida en torneos)",
+                            "condition": "",
+                            "price": "~0,02€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/VSTAR-Universe/Absol-V1-s12a083?language=7&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 7,
+                    "name": "Grovyle",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM8/SM8_ES_21.png",
+                    "expansion": [
+                        "Truenos Perdidos"
+                    ],
+                    "code": "LOT 21",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon",
+                            "format": "Sol y Luna (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Lost-Thunder/Grovyle-LOT21",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 8,
+                    "name": "Dialga",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_95.png",
+                    "expansion": [
+                        "Megaevolución"
+                    ],
+                    "code": "MEG095",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Rare",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Dialga-MEG095?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 9,
+                    "name": "Gorra de Patrulla",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV03/SV03_ES_191.png",
+                    "expansion": [
+                        "Llamas Obsidianas"
+                    ],
+                    "code": "OBF191",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon",
+                            "format": "G (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
                             "hidden": false
                         }
                     ]
@@ -2861,7 +2424,7 @@
                     ],
                     "code": "RCL 54",
                     "noTrade": true,
-                    "reservada": true,
+                    "reservada": false,
                     "vendida": false,
                     "traded": false,
                     "noDisponible": false,
@@ -2870,6 +2433,33 @@
                         {
                             "language": "",
                             "type": "Rare",
+                            "format": "D (no válida en torneos)",
+                            "condition": "",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
+                    "name": "Appletun",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH2/SWSH2_ES_23.png",
+                    "expansion": [
+                        "Choque Rebelde"
+                    ],
+                    "code": "RCL 23",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Rare + Foil",
                             "format": "D (no válida en torneos)",
                             "condition": "",
                             "price": "",
@@ -2929,6 +2519,33 @@
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 6,
+                    "name": "Drizzile",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH6/SWSH6_ES_42.png",
+                    "expansion": [
+                        "Reinado Escalofriante"
+                    ],
+                    "code": "CRE042",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Uncommon + Foil",
+                            "format": "E (no válida en torneos)",
+                            "condition": "",
+                            "price": "~0,10€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chilling-Reign/Drizzile?language=1&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]
@@ -3018,15 +2635,23 @@
         },
         {
             "number": 17,
+            "cards": []
+        },
+        {
+            "number": 18,
+            "cards": []
+        },
+        {
+            "number": 19,
             "cards": [
                 {
                     "slot": 1,
-                    "name": "Rotom",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_61.png",
+                    "name": "Charcadet",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_11.png",
                     "expansion": [
-                        "Chispas Fulgurantes"
+                        "Oscuridad Absoluta"
                     ],
-                    "code": "SSP061",
+                    "code": "PBL011",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -3036,24 +2661,24 @@
                     "variants": [
                         {
                             "language": "",
-                            "type": "Common + Foilñ",
-                            "format": "H",
+                            "type": "Common",
+                            "format": "J",
                             "condition": "",
                             "price": "~0,02€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Rotom-SSP061?language=4&minCondition=2&isReverseHolo=Y",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Charcadet-PBL011?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 2,
-                    "name": "Rotom Calor ex",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_23.png",
+                    "name": "Armarouge",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME05/ME05_ES_12.png",
                     "expansion": [
-                        "Storm Emeralda"
+                        "Oscuridad Absoluta"
                     ],
-                    "code": "m6 015",
+                    "code": "PFL012",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -3063,24 +2688,24 @@
                     "variants": [
                         {
                             "language": "",
-                            "type": "Double Rare",
-                            "format": "J (no válida en torneos)",
+                            "type": "Rare",
+                            "format": "J",
                             "condition": "",
-                            "price": "~0,05€",
+                            "price": "~0,02€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Storm-Emeralda/Heat-Rotom-ex-V1-m6015?language=7&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pitch-Black/Armarouge-V1-PBL012?language=1&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 3,
-                    "name": "Rotom Lavado",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_61.png",
+                    "name": "Ceruledge",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_20.png",
                     "expansion": [
-                        "Rivales Predestinados"
+                        "Fuegos Fantasmales"
                     ],
-                    "code": "DRI061",
+                    "code": "PFL020",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -3089,378 +2714,17 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Wash-Rotom-DRI061?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 5,
-                    "name": "Rotom Ventilador",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV07/SV07_ES_118.png",
-                    "expansion": [
-                        "Corona Astral"
-                    ],
-                    "code": "SCR118",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Stellar-Crown/Fan-Rotom-SCR118?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Rotom Corte",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_9.png",
-                    "expansion": [
-                        "Rivales Predestinados"
-                    ],
-                    "code": "DRI009",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Mow-Rotom-DRI009?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 7,
-                    "name": "Rotom Dron",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH4/SWSH4_ES_151.png",
-                    "expansion": [
-                        "Voltaje Vivido"
-                    ],
-                    "code": "VIV 151",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
+                            "language": "",
                             "type": "Uncommon",
-                            "format": "D (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Vivid-Voltage/Drone-Rotom-VIV151?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 8,
-                    "name": "Paloselfi Rotom",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_127.png",
-                    "expansion": [
-                        "Evoluciones Prismáticas"
-                    ],
-                    "code": "PRE127",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Common + Foil",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Roto-Stick-PRE127?language=4&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 9,
-                    "name": "Rotom",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_92.png",
-                    "expansion": [
-                        "Héroes Ascendentes"
-                    ],
-                    "code": "ASC092",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Common + Foil",
                             "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
+                            "condition": "",
+                            "price": "~0,02€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Ascended-Heroes-Additionals/Rotom-V1-xASC092?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "number": 18,
-            "cards": [
-                {
-                    "slot": 1,
-                    "name": "Eevee ex [Teracristal]",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_75.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
-                    ],
-                    "code": "PRE075",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare + Play! Stamp",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Eevee-ex-PPS7PRE-075?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Phantasmal-Flames/Ceruledge-PFL020?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
                 },
-                {
-                    "slot": 3,
-                    "name": "Jolteon",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV3PT5/SV3PT5_ES_135.png",
-                    "expansion": [
-                        "151"
-                    ],
-                    "code": "MEW135",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Inglés",
-                            "type": "Rare",
-                            "format": "G (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/151/Jolteon-MEW135?language=1&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Flareon ex [Teracristal]",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_14.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
-                    ],
-                    "code": "PRE014",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare + Play! Stamp",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Flareon-ex-PPS7PRE-014?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 5,
-                    "name": "Espeon ex [Teracristal]",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_34.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
-                    ],
-                    "code": "PRE034",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare + Play! Stamp",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Espeon-ex-PPS7PRE-034?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 6,
-                    "name": "Umbreon",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_59.png",
-                    "expansion": [
-                        "Evoluciones Prismáticas"
-                    ],
-                    "code": "PRE059",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Rare + Foil",
-                            "format": "G (no válida en torneos)",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Umbreon-PRE059?language=4&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 7,
-                    "name": "Glaceon",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_25.png",
-                    "expansion": [
-                        "Evoluciones Prismáticas"
-                    ],
-                    "code": "PRE025",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Rare",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Prismatic-Evolutions/Glaceon-PRE025?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 8,
-                    "name": "Leafeon ex [Teracristal]",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV8PT5/SV8PT5_ES_6.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
-                    ],
-                    "code": "PRE006",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare + Play! Stamp",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Leafeon-ex-PPS7PRE-006?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 9,
-                    "name": "Sylveon ex [Teracristal]",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV08/SV08_ES_86.png",
-                    "expansion": [
-                        "Sobre de premio de Play! (serie 7)"
-                    ],
-                    "code": "SSP086",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Double Rare + Play! Stamp",
-                            "format": "H",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Sylveon-ex-PPS7SSP-086?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "number": 19,
-            "cards": [
                 {
                     "slot": 4,
                     "name": "Raikou",

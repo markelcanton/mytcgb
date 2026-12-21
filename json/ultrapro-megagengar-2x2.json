@@ -580,33 +580,6 @@
             "cards": [
                 {
                     "slot": 1,
-                    "name": "Dialga",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_95.png",
-                    "expansion": [
-                        "Megaevolución"
-                    ],
-                    "code": "MEG095",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "Español",
-                            "type": "Rare",
-                            "format": "I",
-                            "condition": "Near Mint",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Dialga-MEG095?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 2,
                     "name": "Zacian",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_45.png",
                     "expansion": [
@@ -638,6 +611,33 @@
                             "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Inferno-X/Zacian-V1-m2039?language=10&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 2,
+                    "name": "Zamazenta",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH2/SWSH2_ES_140.png",
+                    "expansion": [
+                        "Shiny Star V"
+                    ],
+                    "code": "cs2aC 085",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "",
+                            "type": "Rare",
+                            "format": "D (no válida en torneos)",
+                            "condition": "",
+                            "price": "~0,20€",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Vivid-Portrayals-Obsidian/Zamazenta-CS2aC085?language=6&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -964,10 +964,11 @@
                     "name": "Regirock",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH4/SWSH4_ES_89.png",
                     "expansion": [
-                        "Voltaje Vivido"
+                        "Voltaje Vivido",
+                        "Legendary Pulse"
                     ],
-                    "code": "VIV 89",
-                    "noTrade": true,
+                    "code": "VIV 89, s3a 037",
+                    "noTrade": false,
                     "reservada": false,
                     "vendida": false,
                     "traded": false,
@@ -976,24 +977,32 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Rare + Foil",
+                            "type": "Rare",
                             "format": "D (no válida en torneos)",
                             "condition": "Near Mint",
                             "price": "",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Vivid-Voltage/Regirock-VIV89?language=4&minCondition=2&isReverseHolo=Y",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Vivid-Voltage/Regirock-VIV89?language=4&minCondition=2",
+                            "hidden": true
+                        },
+                        {
+                            "language": "Japonés",
+                            "type": "Rare",
+                            "format": "D (no válida en torneos)",
+                            "condition": "Excellent",
+                            "price": "0,20€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Legendary-Heartbeat/Regirock-s3a37?language=7&minCondition=3",
                             "hidden": false
                         }
                     ]
                 },
                 {
                     "slot": 4,
-                    "name": "Grovyle",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM8/SM8_ES_21.png",
-                    "expansion": [
-                        "Truenos Perdidos"
-                    ],
-                    "code": "LOT 21",
+                    "name": "Heatran",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SM5/SM5_ES_88.png",
+                    "expansion": [],
+                    "code": "sm5S 042",
                     "noTrade": true,
                     "reservada": false,
                     "vendida": false,
@@ -1003,12 +1012,12 @@
                     "variants": [
                         {
                             "language": "",
-                            "type": "Uncommon",
-                            "format": "Sol y Luna (no válida en torneos)",
+                            "type": "Rare",
+                            "format": "B (no válida en torneos)",
                             "condition": "",
-                            "price": "",
+                            "price": "~0,40€",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Lost-Thunder/Grovyle-LOT21",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Ultra-Sun/Heatran?language=7&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -1521,6 +1530,33 @@
                 },
                 {
                     "slot": 2,
+                    "name": "Tyranitar",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/PGO/PGO_ES_43.png",
+                    "expansion": [
+                        "Pokémon GO"
+                    ],
+                    "code": "PGO043",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon",
+                            "format": "F (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "",
+                            "stock": 0,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pokemon-GO/Tyranitar-PGO043?language=1&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 3,
                     "name": "Poképarada",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/PGO/PGO_ES_68.png",
                     "expansion": [
@@ -1542,60 +1578,6 @@
                             "price": "",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Pokemon-GO/PokeStop-V1-PGO068?language=4&minCondition=2",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 3,
-                    "name": "Gorra de Patrulla",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV03/SV03_ES_191.png",
-                    "expansion": [
-                        "Llamas Obsidianas"
-                    ],
-                    "code": "OBF191",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Uncommon",
-                            "format": "G (no válida en torneos)",
-                            "condition": "",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 4,
-                    "name": "Appletun",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH2/SWSH2_ES_23.png",
-                    "expansion": [
-                        "Choque Rebelde"
-                    ],
-                    "code": "RCL 23",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Rare + Foil",
-                            "format": "D (no válida en torneos)",
-                            "condition": "",
-                            "price": "",
-                            "stock": 0,
-                            "cardmarket-link": "",
                             "hidden": false
                         }
                     ]
@@ -2123,33 +2105,6 @@
                             "price": "~0,02€",
                             "stock": 0,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Phantasmal-Flames/Sableye-PFL059?language=1&minCondition=2&isReverseHolo=Y",
-                            "hidden": false
-                        }
-                    ]
-                },
-                {
-                    "slot": 2,
-                    "name": "Drizzile",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SWSH6/SWSH6_ES_42.png",
-                    "expansion": [
-                        "Reinado Escalofriante"
-                    ],
-                    "code": "CRE042",
-                    "noTrade": true,
-                    "reservada": false,
-                    "vendida": false,
-                    "traded": false,
-                    "noDisponible": false,
-                    "conseguida": false,
-                    "variants": [
-                        {
-                            "language": "",
-                            "type": "Uncommon + Foil",
-                            "format": "E (no válida en torneos)",
-                            "condition": "",
-                            "price": "~0,10€",
-                            "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Chilling-Reign/Drizzile?language=1&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]

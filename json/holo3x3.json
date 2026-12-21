@@ -6,11 +6,11 @@
                 {
                     "slot": 1,
                     "name": "Charmander",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_11.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_20.png",
                     "expansion": [
-                        "Fuegos Fantasmales"
+                        "Héroes Ascendentes"
                     ],
-                    "code": "m2 011",
+                    "code": "ASC020",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -19,13 +19,13 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Coreano",
-                            "type": "Common",
-                            "format": "I (no válidas en torneos)",
+                            "language": "Inglés",
+                            "type": "Common + Foil",
+                            "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,25€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Inferno-X/Charmander-m2011?language=10&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Ascended-Heroes-Additionals/Charmander-V3-xASC020?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -10016,6 +10016,16 @@
                             "price": "0,05€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Iron-Crown-SSP132?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Inglés",
+                            "type": "Rare",
+                            "format": "H",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Surging-Sparks/Iron-Crown-SSP132?language=1&minCondition=2",
                             "hidden": false
                         }
                     ]
