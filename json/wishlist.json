@@ -728,11 +728,11 @@
                 {
                     "slot": 2,
                     "name": "Lucario",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/MEP/MEP_ES_95.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/BW8/BW8_ES_78.png",
                     "expansion": [
-                        "MEP Black Star Promos"
+                        "Tormenta Plasma"
                     ],
-                    "code": "MEP095",
+                    "code": "PLS 78",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -741,13 +741,13 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Español preferiblemente. Si es en Inglés, también bien",
+                            "language": "Español preferiblemente",
                             "type": "",
                             "format": "",
                             "condition": "Mejor estado a ser posible",
-                            "price": "El precio en Español oscila los 0,02€-0,20€ en Cardmarket",
+                            "price": "El precio en Español (vía Cardmarket) oscila los 2€.",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEP-Black-Star-Promos/Lucario-MEP095?language=1,4&minCondition=3",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Plasma-Storm/Lucario-PLS78?language=1,4&minCondition=3",
                             "hidden": false
                         }
                     ]
@@ -809,11 +809,11 @@
                 {
                     "slot": 5,
                     "name": "Lucario",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/BW8/BW8_ES_78.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/MEP/MEP_ES_95.png",
                     "expansion": [
-                        "Tormenta Plasma"
+                        "MEP Black Star Promos"
                     ],
-                    "code": "PLS 78",
+                    "code": "MEP095",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -822,13 +822,13 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "Español preferiblemente",
+                            "language": "Español preferiblemente. Si es en Inglés, también bien",
                             "type": "",
                             "format": "",
                             "condition": "Mejor estado a ser posible",
-                            "price": "El precio en Español (vía Cardmarket) oscila los 2€.",
+                            "price": "El precio en Español oscila los 0,02€-0,20€ en Cardmarket",
                             "stock": 0,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Plasma-Storm/Lucario-PLS78?language=1,4&minCondition=3",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEP-Black-Star-Promos/Lucario-MEP095?language=1,4&minCondition=3",
                             "hidden": false
                         }
                     ]

@@ -168,11 +168,11 @@
                 {
                     "slot": 7,
                     "name": "Sandshrew",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_68.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_49.png",
                     "expansion": [
-                        "Megaevolución"
+                        "Dominio Delta"
                     ],
-                    "code": "MEG068",
+                    "code": "DLR049",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -182,12 +182,12 @@
                     "variants": [
                         {
                             "language": "Español",
-                            "type": "Common",
-                            "format": "I",
+                            "type": "Common + Foil",
+                            "format": "J",
                             "condition": "Near Mint",
-                            "price": "0,05€",
+                            "price": "0,10€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Sandshrew-MEG068?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Sandshrew-DLR049?language=4&minCondition=2&isReverseHolo=Y",
                             "hidden": false
                         }
                     ]
@@ -195,11 +195,11 @@
                 {
                     "slot": 8,
                     "name": "Sandslash",
-                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_69.png",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME06/ME06_ES_50.png",
                     "expansion": [
-                        "Megaevolución"
+                        "Dominio Delta"
                     ],
-                    "code": "MEG069",
+                    "code": "DLR050",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -210,11 +210,11 @@
                         {
                             "language": "Español",
                             "type": "Common",
-                            "format": "I",
+                            "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
-                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Sandslash-MEG069?language=4&minCondition=2",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Sandslash-DLR050?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -3439,9 +3439,10 @@
                     "name": "Clamperl",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_54.png",
                     "expansion": [
-                        "Rivales Predestinados"
+                        "Rivales Predestinados",
+                        "Glory of Team Rocket"
                     ],
-                    "code": "DRI054",
+                    "code": "DRI054, sv10 023",
                     "noTrade": false,
                     "reservada": false,
                     "vendida": false,
@@ -3454,9 +3455,19 @@
                             "type": "Common + Foil",
                             "format": "I",
                             "condition": "Near Mint",
-                            "price": "0,10€",
+                            "price": "0,05€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Destined-Rivals/Clamperl-V1-DRI054?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Coreano",
+                            "type": "Common",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/The-Glory-of-Team-Rocket/Clamperl-V1-sv10023?language=10&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -3604,7 +3615,8 @@
                     "name": "Latios",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME01/ME01_ES_101.png",
                     "expansion": [
-                        "Megaevolución"
+                        "Megaevolución",
+                        "Sobre de premio de Play! (serie 8)"
                     ],
                     "code": "MEG101",
                     "noTrade": false,
@@ -3622,6 +3634,16 @@
                             "price": "0,05€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Mega-Evolution/Latios-MEG101?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,80€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Latios-PPS8MEG-101?language=4&minCondition=2",
                             "hidden": false
                         },
                         {
@@ -4495,7 +4517,7 @@
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 1,
+                            "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Magmortar-V1-DLR021?language=4&minCondition=2",
                             "hidden": false
                         }
@@ -5245,7 +5267,7 @@
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 1,
+                            "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Crustle-PPS9DRI-012?language=4&minCondition=2",
                             "hidden": false
                         }
@@ -5560,7 +5582,7 @@
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 1,
+                            "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Frillish-DLR027?language=4&minCondition=2",
                             "hidden": false
                         }
@@ -5961,7 +5983,7 @@
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 1,
+                            "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Thundurus-DLR035?language=4&minCondition=2",
                             "hidden": false
                         }
@@ -8836,7 +8858,7 @@
                             "format": "J",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 1,
+                            "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Enamorus-V1-DLR048?language=4&minCondition=2",
                             "hidden": false
                         }
@@ -8928,7 +8950,8 @@
                     "name": "Tarountula del Team Rocket",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME2PT5/ME2PT5_ES_18.png",
                     "expansion": [
-                        "Héroes Ascendentes"
+                        "Glory of Team Rocket",
+                        "MEGA Dream ex"
                     ],
                     "code": "m2a 015",
                     "noTrade": false,
@@ -8940,12 +8963,22 @@
                     "variants": [
                         {
                             "language": "Japonés",
-                            "type": "Common",
-                            "format": "I",
+                            "type": "Common (m2a)",
+                            "format": "I (no válida en torneos)",
                             "condition": "Near Mint",
                             "price": "0,05€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/MEGA-Dream-ex/Team-Rockets-Tarountula-m2a015?language=7&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Coreano",
+                            "type": "Common (sv10)",
+                            "format": "I (no válida en torneos)",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/The-Glory-of-Team-Rocket/Team-Rockets-Tarountula-sv10008?language=10&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -8973,6 +9006,16 @@
                             "price": "0,10€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Spidops-V1-PPS8DRI-020?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Rare + Foil + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,50€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Team-Rockets-Spidops-V2-PPS8DRI-020?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -10627,6 +10670,16 @@
                     "variants": [
                         {
                             "language": "Español",
+                            "type": "Uncommon",
+                            "format": "J",
+                            "condition": "Near Mint",
+                            "price": "0,05€",
+                            "stock": 2,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Delta-Reign/Aarune-V1-DLR089?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
                             "type": "Uncommon + Foil",
                             "format": "J",
                             "condition": "Near Mint",
@@ -11260,7 +11313,8 @@
                     "name": "Comefuego",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_89.png",
                     "expansion": [
-                        "Fuegos Fantasmales"
+                        "Fuegos Fantasmales",
+                        "Sobre de premio de Play! (serie 9)"
                     ],
                     "code": "PFL089",
                     "noTrade": false,
@@ -11278,6 +11332,16 @@
                             "price": "0,05€",
                             "stock": 1,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Phantasmal-Flames/Firebreather-V1-PFL089?language=4&minCondition=2",
+                            "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Firebreather-V1-PPS9PFL-089?language=4&minCondition=2",
                             "hidden": false
                         }
                     ]
@@ -12299,7 +12363,7 @@
                             "format": "I",
                             "condition": "Near Mint",
                             "price": "0,05€",
-                            "stock": 1,
+                            "stock": 2,
                             "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Blowtorch-PPS9PFL-086?language=4&minCondition=2",
                             "hidden": false
                         },
@@ -13175,7 +13239,7 @@
                         "Sobre de premio de Play! (serie 8)"
                     ],
                     "code": "JTG150",
-                    "noTrade": true,
+                    "noTrade": false,
                     "reservada": false,
                     "vendida": false,
                     "traded": false,
@@ -13183,14 +13247,54 @@
                     "conseguida": false,
                     "variants": [
                         {
-                            "language": "",
+                            "language": "Español",
                             "type": "Uncommon",
                             "format": "I",
-                            "condition": "",
-                            "price": "",
+                            "condition": "Near Mint",
+                            "price": "~0,02€",
                             "stock": 0,
-                            "cardmarket-link": "",
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Journey-Together/Levincia-JTG150?language=4&minCondition=2",
                             "hidden": false
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp (serie 7)",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Seven/Levincia-V1-PPS7JTG-150?language=4&minCondition=2",
+                            "hidden": true
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp (serie 8)",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Levincia-V1-PPS8JTG-150?language=4&minCondition=2",
+                            "hidden": true
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil + Play! Stamp (serie 8)",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "0,10€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Eight/Levincia-V2-PPS8JTG-150?language=4&minCondition=2",
+                            "hidden": true
+                        },
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Foil + Play! Stamp (serie 9)",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "1€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Levincia-PPS9JTG-150?language=4&minCondition=2&isReverseHolo=Y",
+                            "hidden": true
                         }
                     ]
                 },
@@ -13309,6 +13413,33 @@
                 },
                 {
                     "slot": 3,
+                    "name": "Jaula de Combate",
+                    "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/ME02/ME02_ES_85.png",
+                    "expansion": [
+                        "Sobre de premio de Play! (serie 9)"
+                    ],
+                    "code": "PFL085",
+                    "noTrade": true,
+                    "reservada": false,
+                    "vendida": false,
+                    "traded": false,
+                    "noDisponible": false,
+                    "conseguida": false,
+                    "variants": [
+                        {
+                            "language": "Español",
+                            "type": "Uncommon + Play! Stamp",
+                            "format": "I",
+                            "condition": "Near Mint",
+                            "price": "~0,05€",
+                            "stock": 1,
+                            "cardmarket-link": "https://www.cardmarket.com/es/Pokemon/Products/Singles/Play-Pokemon-Prize-Pack-Series-Nine/Battle-Cage-PPS9PFL-085?language=4&minCondition=2",
+                            "hidden": false
+                        }
+                    ]
+                },
+                {
+                    "slot": 4,
                     "name": "Energía del Team Rocket",
                     "image": "https://assets.pokemon.com/static-assets/content-assets/cms2-es-es/img/cards/web/SV10/SV10_ES_182.png",
                     "expansion": [
